@@ -1,0 +1,7 @@
+build/
+node_modules/
+vendor/
+.DS_Store
+.claude/
+.phpcs-cache
+composer.lock

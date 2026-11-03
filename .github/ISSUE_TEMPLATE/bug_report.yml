@@ -1,0 +1,51 @@
+name: Bug report
+description: Something in MCP Connect doesn't work as expected.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead? Include any error messages.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to Tools → MCP Connect
+        2. ...
+    validations:
+      required: true
+  - type: input
+    id: mcp-connect
+    attributes:
+      label: MCP Connect version
+    validations:
+      required: true
+  - type: input
+    id: adapter
+    attributes:
+      label: MCP Adapter version
+  - type: input
+    id: wordpress
+    attributes:
+      label: WordPress and PHP versions
+      placeholder: WordPress 6.9, PHP 8.3
+  - type: dropdown
+    id: client
+    attributes:
+      label: AI app
+      options:
+        - Claude (web, desktop or mobile)
+        - Claude Desktop (local MCP)
+        - Claude Code
+        - WP-CLI (STDIO)
+        - Other
+  - type: textarea
+    id: logs
+    attributes:
+      label: Self-test result or logs
+      description: The output of the connection self-test, or entries from the MCP error log (Settings tab). Remove passwords first.
+      render: text

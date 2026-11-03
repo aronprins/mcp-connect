@@ -1,0 +1,31 @@
+{
+	"name": "aronprins/mcp-connect",
+	"description": "Connect Claude and other AI apps to WordPress through the MCP Adapter.",
+	"type": "wordpress-plugin",
+	"license": "GPL-2.0-or-later",
+	"homepage": "https://github.com/aronprins/mcp-connect",
+	"authors": [
+		{
+			"name": "Aron & Sharon",
+			"homepage": "https://aronandsharon.com"
+		}
+	],
+	"require": {
+		"php": ">=7.4"
+	},
+	"require-dev": {
+		"wp-coding-standards/wpcs": "^3.1",
+		"phpcompatibility/phpcompatibility-wp": "^2.1",
+		"dealerdirect/phpcodesniffer-composer-installer": "^1.0"
+	},
+	"config": {
+		"allow-plugins": {
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		}
+	},
+	"scripts": {
+		"lint": "find . -name '*.php' -not -path './vendor/*' -not -path './build/*' -print0 | xargs -0 -n1 php -l > /dev/null",
+		"phpcs": "phpcs",
+		"phpcbf": "phpcbf"
+	}
+}

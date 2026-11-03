@@ -1,0 +1,74 @@
+# Checks every push to main and every pull request.
+
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lint:
+    name: PHP ${{ matrix.php }} syntax
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['7.4', '8.0', '8.1', '8.2', '8.3', '8.4']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+          tools: none
+      - name: Check PHP syntax
+        run: |
+          set -euo pipefail
+          # Deprecations are shown and fail the build too, so newer PHP versions stay clean.
+          find . -name '*.php' -not -path './vendor/*' -print0 \
+            | xargs -0 -n1 php -d display_errors=1 -d error_reporting=-1 -l \
+            | (! grep -v '^No syntax errors')
+
+  phpcs:
+    name: Coding standards
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          coverage: none
+          tools: composer, cs2pr
+      - run: composer install --no-interaction --no-progress
+      - name: Run PHPCS
+        run: vendor/bin/phpcs --report-full --report-checkstyle=./phpcs-report.xml
+      - name: Annotate pull request
+        if: ${{ always() && hashFiles('phpcs-report.xml') != '' }}
+        run: cs2pr ./phpcs-report.xml || true
+
+  plugin-check:
+    name: WordPress Plugin Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build the plugin folder the way releases do
+        run: |
+          set -euo pipefail
+          mkdir -p build/mcp-connect
+          tar -c --exclude-from=.distignore --exclude=./build -f - . | tar -x -C build/mcp-connect
+      - uses: wordpress/plugin-check-action@v1
+        with:
+          build-dir: build/mcp-connect
+          # Checks that only apply to plugins hosted on WordPress.org.
+          exclude-checks: |
+            plugin_updater
+            plugin_readme
+          ignore-warnings: true

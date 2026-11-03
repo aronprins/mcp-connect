@@ -1,0 +1,2395 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: MCP Connect 1.1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/aronprins/mcp-connect/issues\n"
+"Last-Translator: Aron & Sharon <https://aronandsharon.com>\n"
+"Language-Team: Dutch\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-03T13:16:01+00:00\n"
+"PO-Revision-Date: 2026-11-03 12:00+0000\n"
+"Language: nl_NL\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: mcp-connect\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: mcp-connect.php
+#: includes/class-admin-page.php:52
+#: includes/class-admin-page.php:274
+#: includes/class-updater.php:448
+msgid "MCP Connect"
+msgstr "MCP Connect"
+
+#. Plugin URI of the plugin
+#: mcp-connect.php
+msgid "https://github.com/aronprins/mcp-connect"
+msgstr "https://github.com/aronprins/mcp-connect"
+
+#. Description of the plugin
+#: mcp-connect.php
+msgid "Connect Claude and other AI apps to WordPress through the MCP Adapter. Guided setup, 35 abilities with their own on/off switches, multiple connections with their own access rules, and full control over the adapter's settings."
+msgstr "Verbind Claude en andere AI-apps met WordPress via de MCP Adapter. Begeleide installatie, 35 vaardigheden met elk een eigen aan/uit-schakelaar, meerdere verbindingen met eigen toegangsregels en volledige controle over de instellingen van de adapter."
+
+#. Author of the plugin
+#: mcp-connect.php
+#: includes/class-updater.php:451
+msgid "Aron & Sharon"
+msgstr "Aron & Sharon"
+
+#. Author URI of the plugin
+#: mcp-connect.php
+msgid "https://aronandsharon.com"
+msgstr "https://aronandsharon.com"
+
+#: includes/abilities/class-comments.php:29
+msgid "Find comments"
+msgstr "Reacties zoeken"
+
+#: includes/abilities/class-comments.php:30
+msgid "Lists or searches comments, e.g. everything waiting for moderation."
+msgstr "Toont of doorzoekt reacties, bijvoorbeeld alles wat op moderatie wacht."
+
+#: includes/abilities/class-comments.php:33
+msgid "Comment status."
+msgstr "Status van de reactie."
+
+#: includes/abilities/class-comments.php:34
+msgid "Only comments on this post ID."
+msgstr "Alleen reacties op dit bericht-ID."
+
+#: includes/abilities/class-comments.php:35
+#: includes/abilities/class-content.php:79
+#: includes/abilities/class-media.php:41
+#: includes/abilities/class-taxonomies.php:50
+msgid "Text to search for."
+msgstr "Tekst om naar te zoeken."
+
+#: includes/abilities/class-comments.php:47
+msgid "Moderate comment"
+msgstr "Reactie modereren"
+
+#: includes/abilities/class-comments.php:48
+msgid "Approves, unapproves, marks as spam, trashes or restores a comment."
+msgstr "Keurt een reactie goed of af, markeert haar als spam, verplaatst haar naar de prullenbak of zet haar terug."
+
+#: includes/abilities/class-comments.php:52
+#: includes/abilities/class-comments.php:82
+msgid "ID of the comment."
+msgstr "ID van de reactie."
+
+#: includes/abilities/class-comments.php:53
+msgid "What to do."
+msgstr "Wat er moet gebeuren."
+
+#: includes/abilities/class-comments.php:62
+msgid "Reply to comment"
+msgstr "Reageren op reactie"
+
+#: includes/abilities/class-comments.php:63
+msgid "Posts an approved reply to a comment as the connected user."
+msgstr "Plaatst als de verbonden gebruiker een goedgekeurd antwoord op een reactie."
+
+#: includes/abilities/class-comments.php:67
+msgid "ID of the comment to reply to."
+msgstr "ID van de reactie waarop je reageert."
+
+#: includes/abilities/class-comments.php:68
+msgid "Reply text."
+msgstr "Tekst van het antwoord."
+
+#: includes/abilities/class-comments.php:79
+msgid "Permanently delete comment"
+msgstr "Reactie definitief verwijderen"
+
+#: includes/abilities/class-comments.php:80
+msgid "Permanently deletes a comment, skipping the trash. This cannot be undone."
+msgstr "Verwijdert een reactie definitief, zonder prullenbak. Dit kan niet ongedaan worden gemaakt."
+
+#: includes/abilities/class-comments.php:168
+#: includes/abilities/class-comments.php:209
+#: includes/abilities/class-comments.php:250
+msgid "Comment not found."
+msgstr "Reactie niet gevonden."
+
+#: includes/abilities/class-comments.php:191
+msgid "Unknown moderation action."
+msgstr "Onbekende moderatieactie."
+
+#: includes/abilities/class-comments.php:195
+msgid "The comment could not be updated."
+msgstr "De reactie kon niet worden bijgewerkt."
+
+#: includes/abilities/class-comments.php:218
+msgid "The reply is empty."
+msgstr "Het antwoord is leeg."
+
+#: includes/abilities/class-comments.php:236
+msgid "The reply could not be saved."
+msgstr "Het antwoord kon niet worden opgeslagen."
+
+#: includes/abilities/class-comments.php:253
+msgid "The comment could not be deleted."
+msgstr "De reactie kon niet worden verwijderd."
+
+#: includes/abilities/class-content.php:29
+#: includes/abilities/class-media.php:28
+msgid "Title."
+msgstr "Titel."
+
+#: includes/abilities/class-content.php:30
+msgid "Full content. For the block editor use block markup (<!-- wp:paragraph --><p>…</p><!-- /wp:paragraph -->)."
+msgstr "Volledige inhoud. Gebruik voor de blokeditor blokopmaak (<!-- wp:paragraph --><p>…</p><!-- /wp:paragraph -->)."
+
+#: includes/abilities/class-content.php:31
+msgid "Excerpt."
+msgstr "Samenvatting."
+
+#: includes/abilities/class-content.php:32
+msgid "Status. Publishing needs the publish capability for the post type."
+msgstr "Status. Publiceren vereist de publicatierechten voor het berichttype."
+
+#: includes/abilities/class-content.php:33
+msgid "URL slug."
+msgstr "URL-slug."
+
+#: includes/abilities/class-content.php:34
+msgid "Publish date in site time, format YYYY-MM-DD HH:MM:SS. A future date with status \"future\" schedules the post."
+msgstr "Publicatiedatum in de tijd van de site, notatie JJJJ-MM-DD UU:MM:SS. Een datum in de toekomst met status \"future\" plant het bericht in."
+
+#: includes/abilities/class-content.php:35
+msgid "Parent ID for hierarchical types such as pages. 0 for none."
+msgstr "Hoofd-ID voor hiërarchische types zoals pagina's. 0 voor geen."
+
+#: includes/abilities/class-content.php:36
+msgid "Menu order."
+msgstr "Menuvolgorde."
+
+#: includes/abilities/class-content.php:37
+#: includes/abilities/class-content.php:80
+msgid "Author user ID."
+msgstr "Gebruikers-ID van de auteur."
+
+#: includes/abilities/class-content.php:38
+msgid "Page template file or block template slug. Empty string for the default template."
+msgstr "Bestand van het paginatemplate of slug van het bloktemplate. Lege tekst voor het standaardtemplate."
+
+#: includes/abilities/class-content.php:39
+msgid "Attachment ID for the featured image. 0 removes it."
+msgstr "Bijlage-ID voor de uitgelichte afbeelding. 0 verwijdert haar."
+
+#: includes/abilities/class-content.php:42
+msgid "Terms keyed by taxonomy, e.g. {\"category\": [\"News\"], \"post_tag\": [\"launch\", 12]}. Values are term IDs or names; new names are created. Replaces existing terms for each taxonomy given."
+msgstr "Termen per taxonomie, bijvoorbeeld {\"category\": [\"Nieuws\"], \"post_tag\": [\"lancering\", 12]}. Waarden zijn term-ID's of namen; nieuwe namen worden aangemaakt. Vervangt de bestaande termen van elke opgegeven taxonomie."
+
+#: includes/abilities/class-content.php:50
+msgid "Custom fields as key => value. A null value deletes the field."
+msgstr "Aangepaste velden als sleutel => waarde. Een null-waarde verwijdert het veld."
+
+#: includes/abilities/class-content.php:57
+msgid "List post types"
+msgstr "Berichttypes tonen"
+
+#: includes/abilities/class-content.php:58
+msgid "Lists the post types (posts, pages, custom post types) available on the site, with their taxonomies and supported features."
+msgstr "Toont de berichttypes (berichten, pagina's, aangepaste berichttypes) op de site, met hun taxonomieën en ondersteunde functies."
+
+#: includes/abilities/class-content.php:66
+msgid "Find posts or pages"
+msgstr "Berichten of pagina's zoeken"
+
+#: includes/abilities/class-content.php:67
+msgid "Searches posts, pages or any custom post type by text, status, author, parent or term. Returns summaries without content; use get-post for the full content."
+msgstr "Doorzoekt berichten, pagina's of elk aangepast berichttype op tekst, status, auteur, hoofditem of term. Geeft samenvattingen zonder inhoud terug; gebruik get-post voor de volledige inhoud."
+
+#: includes/abilities/class-content.php:70
+msgid "Post type, e.g. \"post\", \"page\", or \"any\"."
+msgstr "Berichttype, bijvoorbeeld \"post\", \"page\" of \"any\"."
+
+#: includes/abilities/class-content.php:73
+msgid "Statuses to include. Defaults to all except trash."
+msgstr "Statussen om mee te nemen. Standaard alles behalve de prullenbak."
+
+#: includes/abilities/class-content.php:81
+msgid "Parent ID (pages)."
+msgstr "Hoofd-ID (pagina's)."
+
+#: includes/abilities/class-content.php:82
+msgid "Taxonomy to filter by, e.g. \"category\". Use together with terms."
+msgstr "Taxonomie om op te filteren, bijvoorbeeld \"category\". Gebruik samen met terms."
+
+#: includes/abilities/class-content.php:85
+msgid "Term IDs or slugs to filter by."
+msgstr "Term-ID's of slugs om op te filteren."
+
+#: includes/abilities/class-content.php:88
+msgid "Sort field."
+msgstr "Sorteerveld."
+
+#: includes/abilities/class-content.php:89
+msgid "Sort direction."
+msgstr "Sorteerrichting."
+
+#: includes/abilities/class-content.php:103
+msgid "Get post or page"
+msgstr "Bericht of pagina ophalen"
+
+#: includes/abilities/class-content.php:104
+msgid "Gets one post, page or custom post type item by ID, including its raw content (block markup), terms and optionally custom fields."
+msgstr "Haalt één bericht, pagina of item van een aangepast berichttype op via het ID, inclusief de ruwe inhoud (blokopmaak), termen en optioneel aangepaste velden."
+
+#: includes/abilities/class-content.php:107
+#: includes/abilities/class-content.php:153
+#: includes/abilities/class-content.php:181
+#: includes/abilities/class-content.php:193
+#: includes/abilities/class-content.php:205
+#: includes/abilities/class-content.php:216
+msgid "ID of the post or page."
+msgstr "ID van het bericht of de pagina."
+
+#: includes/abilities/class-content.php:108
+msgid "Include the raw content."
+msgstr "De ruwe inhoud meesturen."
+
+#: includes/abilities/class-content.php:109
+msgid "Include custom fields."
+msgstr "Aangepaste velden meesturen."
+
+#: includes/abilities/class-content.php:121
+msgid "Create post or page"
+msgstr "Bericht of pagina maken"
+
+#: includes/abilities/class-content.php:122
+msgid "Creates a post, page or custom post type item. Defaults to a draft."
+msgstr "Maakt een bericht, pagina of item van een aangepast berichttype. Standaard als concept."
+
+#: includes/abilities/class-content.php:126
+msgid "Post type, e.g. \"post\" or \"page\"."
+msgstr "Berichttype, bijvoorbeeld \"post\" of \"page\"."
+
+#: includes/abilities/class-content.php:149
+msgid "Update post or page"
+msgstr "Bericht of pagina bijwerken"
+
+#: includes/abilities/class-content.php:150
+msgid "Updates an existing post, page or custom post type item. Only the fields you pass are changed. WordPress keeps a revision of the previous version."
+msgstr "Werkt een bestaand bericht, bestaande pagina of bestaand item van een aangepast berichttype bij. Alleen de velden die je meestuurt veranderen. WordPress bewaart een revisie van de vorige versie."
+
+#: includes/abilities/class-content.php:178
+msgid "Move post or page to trash"
+msgstr "Bericht of pagina naar prullenbak verplaatsen"
+
+#: includes/abilities/class-content.php:179
+msgid "Moves a post, page or custom post type item to the trash. It can be restored with restore-post."
+msgstr "Verplaatst een bericht, pagina of item van een aangepast berichttype naar de prullenbak. Terugzetten kan met restore-post."
+
+#: includes/abilities/class-content.php:190
+msgid "Restore post or page from trash"
+msgstr "Bericht of pagina terugzetten uit prullenbak"
+
+#: includes/abilities/class-content.php:191
+msgid "Restores a trashed post, page or custom post type item. It comes back as a draft."
+msgstr "Zet een bericht, pagina of item van een aangepast berichttype terug uit de prullenbak. Het komt terug als concept."
+
+#: includes/abilities/class-content.php:202
+msgid "Permanently delete post or page"
+msgstr "Bericht of pagina definitief verwijderen"
+
+#: includes/abilities/class-content.php:203
+msgid "Permanently deletes a post, page or custom post type item, skipping the trash. This cannot be undone."
+msgstr "Verwijdert een bericht, pagina of item van een aangepast berichttype definitief, zonder prullenbak. Dit kan niet ongedaan worden gemaakt."
+
+#: includes/abilities/class-content.php:214
+msgid "List revisions"
+msgstr "Revisies tonen"
+
+#: includes/abilities/class-content.php:215
+msgid "Lists saved revisions of a post or page, newest first."
+msgstr "Toont de opgeslagen revisies van een bericht of pagina, nieuwste eerst."
+
+#: includes/abilities/class-content.php:225
+msgid "Restore revision"
+msgstr "Revisie terugzetten"
+
+#: includes/abilities/class-content.php:226
+msgid "Restores a post or page to an earlier revision (use list-revisions to find the revision ID)."
+msgstr "Zet een bericht of pagina terug naar een eerdere revisie (gebruik list-revisions om het revisie-ID te vinden)."
+
+#: includes/abilities/class-content.php:228
+msgid "ID of the revision."
+msgstr "ID van de revisie."
+
+#. translators: %s: post type name.
+#: includes/abilities/class-content.php:280
+#, php-format
+msgid "Unknown or unsupported post type \"%s\". Use list-post-types to see what's available."
+msgstr "Onbekend of niet ondersteund berichttype \"%s\". Gebruik list-post-types om te zien wat beschikbaar is."
+
+#. translators: %d: attachment ID.
+#: includes/abilities/class-content.php:402
+#, php-format
+msgid "Featured image not set: attachment %d is not an image."
+msgstr "Uitgelichte afbeelding niet ingesteld: bijlage %d is geen afbeelding."
+
+#. translators: %s: post type name.
+#: includes/abilities/class-content.php:440
+#, php-format
+msgid "Unknown or unsupported post type \"%s\"."
+msgstr "Onbekend of niet ondersteund berichttype \"%s\"."
+
+#: includes/abilities/class-content.php:504
+msgid "The trash is disabled on this site, so trashing would delete permanently. Use delete-post if that is intended."
+msgstr "De prullenbak staat op deze site uit, dus naar de prullenbak verplaatsen zou definitief verwijderen. Gebruik delete-post als dat de bedoeling is."
+
+#: includes/abilities/class-content.php:507
+msgid "This item is already in the trash."
+msgstr "Dit item staat al in de prullenbak."
+
+#: includes/abilities/class-content.php:510
+msgid "The item could not be moved to the trash."
+msgstr "Het item kon niet naar de prullenbak worden verplaatst."
+
+#. translators: %s: post title.
+#: includes/abilities/class-content.php:517
+#, php-format
+msgid "Moved \"%s\" to the trash."
+msgstr "\"%s\" naar de prullenbak verplaatst."
+
+#: includes/abilities/class-content.php:535
+msgid "This item is not in the trash."
+msgstr "Dit item staat niet in de prullenbak."
+
+#: includes/abilities/class-content.php:538
+msgid "The item could not be restored."
+msgstr "Het item kon niet worden teruggezet."
+
+#: includes/abilities/class-content.php:555
+msgid "The item could not be deleted."
+msgstr "Het item kon niet worden verwijderd."
+
+#. translators: %s: title of the post or media item.
+#: includes/abilities/class-content.php:562
+#: includes/abilities/class-media.php:280
+#, php-format
+msgid "Permanently deleted \"%s\"."
+msgstr "\"%s\" definitief verwijderd."
+
+#: includes/abilities/class-content.php:604
+msgid "Revision not found."
+msgstr "Revisie niet gevonden."
+
+#: includes/abilities/class-content.php:608
+msgid "The revision could not be restored."
+msgstr "De revisie kon niet worden teruggezet."
+
+#: includes/abilities/class-editor.php:32
+msgid "List block types"
+msgstr "Bloktypes tonen"
+
+#: includes/abilities/class-editor.php:33
+msgid "Lists registered blocks (core and plugin blocks) with their attributes, to help write valid block markup."
+msgstr "Toont de geregistreerde blokken (van WordPress en van plugins) met hun attributen, als hulp bij het schrijven van geldige blokopmaak."
+
+#: includes/abilities/class-editor.php:36
+#: includes/abilities/class-editor.php:49
+msgid "Filter by text in the name or title."
+msgstr "Filteren op tekst in de naam of titel."
+
+#: includes/abilities/class-editor.php:37
+msgid "Only blocks from this namespace, e.g. \"core\" or \"woocommerce\"."
+msgstr "Alleen blokken uit deze namespace, bijvoorbeeld \"core\" of \"woocommerce\"."
+
+#: includes/abilities/class-editor.php:45
+msgid "List block patterns"
+msgstr "Blokpatronen tonen"
+
+#: includes/abilities/class-editor.php:46
+msgid "Lists registered block patterns from the theme and plugins. Pass a name to get that pattern's block markup. Synced patterns are wp_block posts (find-posts)."
+msgstr "Toont de geregistreerde blokpatronen van het thema en plugins. Geef een naam op om de blokopmaak van dat patroon te krijgen. Gesynchroniseerde patronen zijn wp_block-berichten (find-posts)."
+
+#: includes/abilities/class-editor.php:50
+msgid "Only patterns in this category, e.g. \"header\"."
+msgstr "Alleen patronen in deze categorie, bijvoorbeeld \"header\"."
+
+#: includes/abilities/class-editor.php:51
+msgid "Exact pattern name; returns its content."
+msgstr "Exacte naam van het patroon; geeft de inhoud ervan terug."
+
+#: includes/abilities/class-editor.php:127
+msgid "Pattern not found."
+msgstr "Patroon niet gevonden."
+
+#: includes/abilities/class-extensions.php:26
+msgid "Plugin file as returned by list-plugins, e.g. \"akismet/akismet.php\"."
+msgstr "Pluginbestand zoals list-plugins het teruggeeft, bijvoorbeeld \"akismet/akismet.php\"."
+
+#: includes/abilities/class-extensions.php:33
+msgid "List plugins"
+msgstr "Plugins tonen"
+
+#: includes/abilities/class-extensions.php:34
+msgid "Lists installed plugins with version, active state and available updates."
+msgstr "Toont de geïnstalleerde plugins met versie, actieve status en beschikbare updates."
+
+#: includes/abilities/class-extensions.php:42
+msgid "Activate plugin"
+msgstr "Plugin activeren"
+
+#: includes/abilities/class-extensions.php:43
+msgid "Activates an installed plugin."
+msgstr "Activeert een geïnstalleerde plugin."
+
+#: includes/abilities/class-extensions.php:54
+msgid "Deactivate plugin"
+msgstr "Plugin deactiveren"
+
+#: includes/abilities/class-extensions.php:55
+msgid "Deactivates an active plugin. MCP Connect and the MCP Adapter cannot be deactivated this way."
+msgstr "Deactiveert een actieve plugin. MCP Connect en de MCP Adapter kunnen op deze manier niet worden gedeactiveerd."
+
+#: includes/abilities/class-extensions.php:66
+msgid "List themes"
+msgstr "Thema's tonen"
+
+#: includes/abilities/class-extensions.php:67
+msgid "Lists installed themes and shows which one is active."
+msgstr "Toont de geïnstalleerde thema's en welk thema actief is."
+
+#. translators: %s: plugin file, e.g. akismet/akismet.php.
+#: includes/abilities/class-extensions.php:111
+#, php-format
+msgid "Plugin \"%s\" is not installed. Use list-plugins for the exact file name."
+msgstr "Plugin \"%s\" is niet geïnstalleerd. Gebruik list-plugins voor de exacte bestandsnaam."
+
+#: includes/abilities/class-extensions.php:161
+msgid "This plugin keeps the AI connection working and cannot be deactivated from here."
+msgstr "Deze plugin houdt de AI-verbinding werkend en kan hier niet worden gedeactiveerd."
+
+#: includes/abilities/class-media.php:29
+msgid "Alternative text (images)."
+msgstr "Alternatieve tekst (afbeeldingen)."
+
+#: includes/abilities/class-media.php:30
+msgid "Caption."
+msgstr "Bijschrift."
+
+#: includes/abilities/class-media.php:31
+msgid "Description."
+msgstr "Beschrijving."
+
+#: includes/abilities/class-media.php:37
+msgid "Find media"
+msgstr "Media zoeken"
+
+#: includes/abilities/class-media.php:38
+msgid "Searches the media library by text and file type."
+msgstr "Doorzoekt de mediabibliotheek op tekst en bestandstype."
+
+#: includes/abilities/class-media.php:42
+msgid "File type filter, e.g. \"image\", \"image/png\", \"video\", \"application/pdf\"."
+msgstr "Filter op bestandstype, bijvoorbeeld \"image\", \"image/png\", \"video\", \"application/pdf\"."
+
+#: includes/abilities/class-media.php:43
+msgid "Only media attached to this post ID."
+msgstr "Alleen media die aan dit bericht-ID gekoppeld zijn."
+
+#: includes/abilities/class-media.php:55
+msgid "Upload media from URL"
+msgstr "Media uploaden vanaf URL"
+
+#: includes/abilities/class-media.php:56
+msgid "Downloads a file from a public URL into the media library, optionally attached to a post."
+msgstr "Downloadt een bestand van een openbare URL naar de mediabibliotheek, optioneel gekoppeld aan een bericht."
+
+#: includes/abilities/class-media.php:61
+msgid "Public http(s) URL of the file."
+msgstr "Openbare http(s)-URL van het bestand."
+
+#: includes/abilities/class-media.php:62
+msgid "File name to save as, including extension. Defaults to the name in the URL."
+msgstr "Bestandsnaam om onder op te slaan, inclusief extensie. Standaard de naam in de URL."
+
+#: includes/abilities/class-media.php:63
+msgid "Post ID to attach the file to."
+msgstr "Bericht-ID om het bestand aan te koppelen."
+
+#: includes/abilities/class-media.php:80
+msgid "Update media details"
+msgstr "Mediagegevens bijwerken"
+
+#: includes/abilities/class-media.php:81
+msgid "Changes the title, alt text, caption or description of a media item."
+msgstr "Wijzigt de titel, alt-tekst, het bijschrift of de beschrijving van een media-item."
+
+#: includes/abilities/class-media.php:84
+#: includes/abilities/class-media.php:98
+msgid "ID of the media item."
+msgstr "ID van het media-item."
+
+#: includes/abilities/class-media.php:95
+msgid "Delete media"
+msgstr "Media verwijderen"
+
+#: includes/abilities/class-media.php:96
+msgid "Permanently deletes a media item and its files. This cannot be undone."
+msgstr "Verwijdert een media-item en de bijbehorende bestanden definitief. Dit kan niet ongedaan worden gemaakt."
+
+#: includes/abilities/class-media.php:142
+msgid "No media item found with that ID."
+msgstr "Geen media-item gevonden met dat ID."
+
+#: includes/abilities/class-media.php:212
+msgid "A valid http(s) URL is required."
+msgstr "Een geldige http(s)-URL is verplicht."
+
+#: includes/abilities/class-media.php:273
+msgid "The media item could not be deleted."
+msgstr "Het media-item kon niet worden verwijderd."
+
+#: includes/abilities/class-menus.php:31
+msgid "List menus"
+msgstr "Menu's tonen"
+
+#: includes/abilities/class-menus.php:32
+msgid "Lists classic navigation menus with their items and theme locations. Block themes use wp_navigation posts instead (find-posts with post_type \"wp_navigation\")."
+msgstr "Toont klassieke navigatiemenu's met hun items en themalocaties. Blokthema's gebruiken in plaats daarvan wp_navigation-berichten (find-posts met post_type \"wp_navigation\")."
+
+#: includes/abilities/class-menus.php:34
+msgid "Include each menu's items."
+msgstr "De items van elk menu meesturen."
+
+#: includes/abilities/class-menus.php:41
+msgid "Add menu item"
+msgstr "Menu-item toevoegen"
+
+#: includes/abilities/class-menus.php:42
+msgid "Adds a link to a classic menu: either a post/page/term (object + object_id) or a custom URL."
+msgstr "Voegt een link toe aan een klassiek menu: een bericht, pagina of term (object + object_id) of een aangepaste URL."
+
+#: includes/abilities/class-menus.php:46
+msgid "ID of the menu."
+msgstr "ID van het menu."
+
+#: includes/abilities/class-menus.php:47
+msgid "Link text. Defaults to the linked item's title."
+msgstr "Linktekst. Standaard de titel van het gelinkte item."
+
+#: includes/abilities/class-menus.php:48
+msgid "Custom URL (for custom links)."
+msgstr "Aangepaste URL (voor aangepaste links)."
+
+#: includes/abilities/class-menus.php:49
+msgid "What to link to: a post type such as \"page\" or \"post\", or a taxonomy such as \"category\"."
+msgstr "Waarnaar gelinkt wordt: een berichttype zoals \"page\" of \"post\", of een taxonomie zoals \"category\"."
+
+#: includes/abilities/class-menus.php:50
+msgid "ID of the post or term to link to."
+msgstr "ID van het bericht of de term waarnaar gelinkt wordt."
+
+#: includes/abilities/class-menus.php:51
+msgid "Parent menu item ID, to create a sub-item."
+msgstr "ID van het hoofdmenu-item, om een subitem te maken."
+
+#: includes/abilities/class-menus.php:52
+msgid "Position in the menu (1 = first)."
+msgstr "Positie in het menu (1 = eerste)."
+
+#: includes/abilities/class-menus.php:61
+msgid "Remove menu item"
+msgstr "Menu-item verwijderen"
+
+#: includes/abilities/class-menus.php:62
+msgid "Removes an item from a classic menu."
+msgstr "Verwijdert een item uit een klassiek menu."
+
+#: includes/abilities/class-menus.php:64
+msgid "ID of the menu item."
+msgstr "ID van het menu-item."
+
+#: includes/abilities/class-menus.php:121
+msgid "Menu not found."
+msgstr "Menu niet gevonden."
+
+#. translators: %s: object type given by the AI.
+#: includes/abilities/class-menus.php:144
+#, php-format
+msgid "\"%s\" is not a post type or taxonomy."
+msgstr "\"%s\" is geen berichttype of taxonomie."
+
+#: includes/abilities/class-menus.php:158
+msgid "Pass either object + object_id, or url."
+msgstr "Geef object + object_id óf url op."
+
+#. translators: %s: menu name.
+#: includes/abilities/class-menus.php:170
+#, php-format
+msgid "Added item to menu \"%s\"."
+msgstr "Item toegevoegd aan menu \"%s\"."
+
+#: includes/abilities/class-menus.php:185
+msgid "Menu item not found."
+msgstr "Menu-item niet gevonden."
+
+#: includes/abilities/class-menus.php:188
+msgid "The menu item could not be removed."
+msgstr "Het menu-item kon niet worden verwijderd."
+
+#: includes/abilities/class-site.php:31
+msgid "Get site settings"
+msgstr "Site-instellingen ophalen"
+
+#: includes/abilities/class-site.php:32
+msgid "Gets the site title, tagline, homepage setup, date/time formats, reading and discussion settings, active theme and WordPress version."
+msgstr "Haalt de sitetitel, slogan, startpagina-instelling, datum- en tijdnotatie, lees- en discussie-instellingen, het actieve thema en de WordPress-versie op."
+
+#: includes/abilities/class-site.php:38
+msgid "Update site settings"
+msgstr "Site-instellingen bijwerken"
+
+#: includes/abilities/class-site.php:39
+msgid "Changes general site settings such as title, tagline, homepage, timezone and posts per page. Site URL, admin email and permalinks are deliberately not changeable."
+msgstr "Wijzigt algemene site-instellingen zoals titel, slogan, startpagina, tijdzone en berichten per pagina. Site-URL, beheerdersmailadres en permalinks zijn bewust niet aan te passen."
+
+#: includes/abilities/class-site.php:43
+msgid "Site title."
+msgstr "Sitetitel."
+
+#: includes/abilities/class-site.php:44
+msgid "Tagline."
+msgstr "Slogan."
+
+#: includes/abilities/class-site.php:45
+msgid "Timezone, e.g. \"Europe/Amsterdam\"."
+msgstr "Tijdzone, bijvoorbeeld \"Europe/Amsterdam\"."
+
+#: includes/abilities/class-site.php:46
+msgid "PHP date format, e.g. \"j F Y\"."
+msgstr "PHP-datumnotatie, bijvoorbeeld \"j F Y\"."
+
+#: includes/abilities/class-site.php:47
+msgid "PHP time format, e.g. \"H:i\"."
+msgstr "PHP-tijdnotatie, bijvoorbeeld \"H:i\"."
+
+#: includes/abilities/class-site.php:49
+msgid "First day of the week, 0 = Sunday."
+msgstr "Eerste dag van de week, 0 = zondag."
+
+#: includes/abilities/class-site.php:56
+msgid "Blog posts per page."
+msgstr "Blogberichten per pagina."
+
+#: includes/abilities/class-site.php:62
+msgid "Homepage shows latest posts or a static page."
+msgstr "De startpagina toont de nieuwste berichten of een statische pagina."
+
+#: includes/abilities/class-site.php:63
+msgid "Page ID used as the static homepage."
+msgstr "Pagina-ID van de statische startpagina."
+
+#: includes/abilities/class-site.php:64
+msgid "Page ID used for the blog posts page."
+msgstr "Pagina-ID van de pagina met blogberichten."
+
+#: includes/abilities/class-site.php:65
+msgid "Whether new posts allow comments."
+msgstr "Of nieuwe berichten reacties toestaan."
+
+#: includes/abilities/class-site.php:66
+msgid "false asks search engines not to index the site."
+msgstr "false vraagt zoekmachines de site niet te indexeren."
+
+#: includes/abilities/class-site.php:139
+msgid "Unknown timezone. Use a name such as \"Europe/Amsterdam\"."
+msgstr "Onbekende tijdzone. Gebruik een naam zoals \"Europe/Amsterdam\"."
+
+#. translators: %s: setting name, e.g. homepage_id.
+#: includes/abilities/class-site.php:149
+#, php-format
+msgid "%s must be the ID of a page."
+msgstr "%s moet het ID van een pagina zijn."
+
+#: includes/abilities/class-taxonomies.php:27
+msgid "Term name."
+msgstr "Naam van de term."
+
+#: includes/abilities/class-taxonomies.php:28
+msgid "Term slug."
+msgstr "Slug van de term."
+
+#: includes/abilities/class-taxonomies.php:29
+msgid "Term description."
+msgstr "Beschrijving van de term."
+
+#: includes/abilities/class-taxonomies.php:30
+msgid "Parent term ID (hierarchical taxonomies such as categories). 0 for none."
+msgstr "ID van de hoofdterm (hiërarchische taxonomieën zoals categorieën). 0 voor geen."
+
+#: includes/abilities/class-taxonomies.php:36
+msgid "List taxonomies"
+msgstr "Taxonomieën tonen"
+
+#: includes/abilities/class-taxonomies.php:37
+msgid "Lists taxonomies (categories, tags and custom taxonomies) and which post types use them."
+msgstr "Toont de taxonomieën (categorieën, tags en aangepaste taxonomieën) en welke berichttypes ze gebruiken."
+
+#: includes/abilities/class-taxonomies.php:45
+msgid "Find terms"
+msgstr "Termen zoeken"
+
+#: includes/abilities/class-taxonomies.php:46
+msgid "Lists or searches the terms of a taxonomy, e.g. all categories."
+msgstr "Toont of doorzoekt de termen van een taxonomie, bijvoorbeeld alle categorieën."
+
+#: includes/abilities/class-taxonomies.php:49
+msgid "Taxonomy, e.g. \"category\" or \"post_tag\"."
+msgstr "Taxonomie, bijvoorbeeld \"category\" of \"post_tag\"."
+
+#: includes/abilities/class-taxonomies.php:51
+msgid "Only direct children of this term ID."
+msgstr "Alleen directe subtermen van dit term-ID."
+
+#: includes/abilities/class-taxonomies.php:63
+msgid "Create term"
+msgstr "Term maken"
+
+#: includes/abilities/class-taxonomies.php:64
+msgid "Creates a category, tag or custom taxonomy term."
+msgstr "Maakt een categorie, tag of term van een aangepaste taxonomie."
+
+#: includes/abilities/class-taxonomies.php:67
+msgid "Taxonomy, e.g. \"category\"."
+msgstr "Taxonomie, bijvoorbeeld \"category\"."
+
+#: includes/abilities/class-taxonomies.php:79
+msgid "Update term"
+msgstr "Term bijwerken"
+
+#: includes/abilities/class-taxonomies.php:80
+msgid "Renames or otherwise changes an existing term."
+msgstr "Hernoemt of wijzigt een bestaande term op een andere manier."
+
+#: includes/abilities/class-taxonomies.php:83
+#: includes/abilities/class-taxonomies.php:98
+msgid "ID of the term."
+msgstr "ID van de term."
+
+#: includes/abilities/class-taxonomies.php:95
+msgid "Delete term"
+msgstr "Term verwijderen"
+
+#: includes/abilities/class-taxonomies.php:96
+msgid "Deletes a term. Posts keep existing but lose the term (posts left without a category move to the default category)."
+msgstr "Verwijdert een term. Berichten blijven bestaan maar verliezen de term (berichten zonder categorie gaan naar de standaardcategorie)."
+
+#. translators: %s: taxonomy name.
+#: includes/abilities/class-taxonomies.php:157
+#: includes/abilities/class-taxonomies.php:220
+#, php-format
+msgid "Unknown taxonomy \"%s\"."
+msgstr "Onbekende taxonomie \"%s\"."
+
+#: includes/abilities/class-taxonomies.php:245
+#: includes/abilities/class-taxonomies.php:263
+msgid "Term not found."
+msgstr "Term niet gevonden."
+
+#: includes/abilities/class-taxonomies.php:270
+msgid "This term could not be deleted (the default category cannot be removed)."
+msgstr "Deze term kon niet worden verwijderd (de standaardcategorie kan niet worden verwijderd)."
+
+#. translators: 1: taxonomy name, 2: term name.
+#: includes/abilities/class-taxonomies.php:277
+#, php-format
+msgid "Deleted %1$s \"%2$s\"."
+msgstr "%1$s \"%2$s\" verwijderd."
+
+#: includes/abilities/class-users.php:28
+msgid "Find users"
+msgstr "Gebruikers zoeken"
+
+#: includes/abilities/class-users.php:29
+msgid "Lists or searches user accounts, including email addresses and roles."
+msgstr "Toont of doorzoekt gebruikersaccounts, inclusief e-mailadressen en rollen."
+
+#: includes/abilities/class-users.php:33
+msgid "Text to search for in name, username or email."
+msgstr "Tekst om naar te zoeken in naam, gebruikersnaam of e-mailadres."
+
+#: includes/abilities/class-users.php:34
+msgid "Only users with this role, e.g. \"editor\"."
+msgstr "Alleen gebruikers met deze rol, bijvoorbeeld \"editor\"."
+
+#: includes/class-actions.php:121
+#: includes/class-updater.php:539
+#: includes/class-updater.php:616
+msgid "You are not allowed to do this."
+msgstr "Je hebt geen toestemming om dit te doen."
+
+#: includes/class-actions.php:176
+msgid "The MCP Adapter is installed and active."
+msgstr "De MCP Adapter is geïnstalleerd en actief."
+
+#: includes/class-actions.php:177
+msgid "The MCP Adapter is active."
+msgstr "De MCP Adapter is actief."
+
+#: includes/class-actions.php:178
+msgid "The MCP Adapter could not be installed automatically. Install it from Plugins → Add New (search \"MCP Adapter\"), then come back here."
+msgstr "De MCP Adapter kon niet automatisch worden geïnstalleerd. Installeer hem via Plugins → Nieuwe plugin (zoek op \"MCP Adapter\") en kom dan hier terug."
+
+#: includes/class-actions.php:179
+msgid "Permissions saved. You can fine-tune each one in the Abilities tab later."
+msgstr "Rechten opgeslagen. Je kunt ze later per stuk verfijnen op het tabblad Vaardigheden."
+
+#: includes/class-actions.php:180
+msgid "Login created. Copy the details below into your AI app; the password is shown for 30 minutes."
+msgstr "Login aangemaakt. Kopieer de gegevens hieronder naar je AI-app; het wachtwoord blijft 30 minuten zichtbaar."
+
+#: includes/class-actions.php:181
+msgid "The login could not be created."
+msgstr "De login kon niet worden aangemaakt."
+
+#: includes/class-actions.php:182
+msgid "New password created. The previous password for this login no longer works, so update your AI apps with this one."
+msgstr "Nieuw wachtwoord aangemaakt. Het vorige wachtwoord van deze login werkt niet meer, dus werk je AI-apps bij met dit wachtwoord."
+
+#: includes/class-actions.php:183
+msgid "Login revoked. AI apps using it can no longer connect."
+msgstr "Login ingetrokken. AI-apps die deze login gebruiken, kunnen geen verbinding meer maken."
+
+#: includes/class-actions.php:184
+msgid "All AI logins revoked. AI apps can no longer connect until you create a new password."
+msgstr "Alle AI-logins ingetrokken. AI-apps kunnen pas weer verbinding maken als je een nieuw wachtwoord aanmaakt."
+
+#: includes/class-actions.php:185
+msgid "Connection saved."
+msgstr "Verbinding opgeslagen."
+
+#: includes/class-actions.php:186
+msgid "Connection created. Connect an app to it below."
+msgstr "Verbinding aangemaakt. Verbind er hieronder een app mee."
+
+#: includes/class-actions.php:187
+msgid "The connection could not be saved."
+msgstr "De verbinding kon niet worden opgeslagen."
+
+#: includes/class-actions.php:188
+msgid "Connection deleted."
+msgstr "Verbinding verwijderd."
+
+#: includes/class-actions.php:189
+msgid "AI access is paused. Every MCP request is refused until you resume it."
+msgstr "AI-toegang is gepauzeerd. Elk MCP-verzoek wordt geweigerd tot je de toegang hervat."
+
+#: includes/class-actions.php:190
+msgid "AI access resumed."
+msgstr "AI-toegang hervat."
+
+#: includes/class-actions.php:191
+msgid "Setup reopened."
+msgstr "Installatie opnieuw geopend."
+
+#: includes/class-actions.php:192
+msgid "Activity log cleared."
+msgstr "Activiteitenlog gewist."
+
+#: includes/class-actions.php:208
+msgid "You are not allowed to install plugins."
+msgstr "Je hebt geen toestemming om plugins te installeren."
+
+#: includes/class-actions.php:259
+msgid "WordPress could not write the plugin files (it may need FTP credentials on this server)."
+msgstr "WordPress kon de pluginbestanden niet wegschrijven (op deze server zijn mogelijk FTP-gegevens nodig)."
+
+#: includes/class-actions.php:314
+msgid "You are not allowed to create users."
+msgstr "Je hebt geen toestemming om gebruikers aan te maken."
+
+#: includes/class-actions.php:320
+msgid "Choose Editor, Author or Administrator."
+msgstr "Kies Redacteur, Auteur of Beheerder."
+
+#: includes/class-actions.php:323
+msgid "You are not allowed to create administrators."
+msgstr "Je hebt geen toestemming om beheerders aan te maken."
+
+#: includes/class-actions.php:326
+msgid "That username is not valid."
+msgstr "Die gebruikersnaam is niet geldig."
+
+#. translators: %s: username.
+#: includes/class-actions.php:337
+#, php-format
+msgid "The username \"%s\" is already taken. Pick another name."
+msgstr "De gebruikersnaam \"%s\" is al in gebruik. Kies een andere naam."
+
+#: includes/class-actions.php:352
+msgid "Account used by AI assistants connected through MCP Connect."
+msgstr "Account dat wordt gebruikt door AI-assistenten die via MCP Connect verbonden zijn."
+
+#: includes/class-actions.php:388
+msgid "That login no longer exists."
+msgstr "Die login bestaat niet meer."
+
+#: includes/class-activity-log.php:50
+msgid "(none)"
+msgstr "(geen)"
+
+#: includes/class-admin-page.php:26
+msgid "Overview"
+msgstr "Overzicht"
+
+#: includes/class-admin-page.php:27
+#: includes/class-admin-page.php:662
+#: includes/class-admin-page.php:981
+msgid "Abilities"
+msgstr "Vaardigheden"
+
+#: includes/class-admin-page.php:28
+msgid "Connections & logins"
+msgstr "Verbindingen & logins"
+
+#: includes/class-admin-page.php:29
+#: includes/class-admin-page.php:190
+msgid "Settings"
+msgstr "Instellingen"
+
+#: includes/class-admin-page.php:30
+#: includes/class-admin-page.php:1165
+msgid "Activity"
+msgstr "Activiteit"
+
+#: includes/class-admin-page.php:107
+msgid "Copied"
+msgstr "Gekopieerd"
+
+#: includes/class-admin-page.php:108
+msgid "Testing…"
+msgstr "Testen…"
+
+#: includes/class-admin-page.php:109
+msgid "The test could not run. Reload the page and try again."
+msgstr "De test kon niet worden uitgevoerd. Herlaad de pagina en probeer het opnieuw."
+
+#: includes/class-admin-page.php:130
+msgid "<strong>MCP Connect</strong> is installed. Connect Claude or another AI app to this site in a few steps."
+msgstr "<strong>MCP Connect</strong> is geïnstalleerd. Verbind Claude of een andere AI-app in een paar stappen met deze site."
+
+#: includes/class-admin-page.php:132
+msgid "Continue setup"
+msgstr "Installatie voortzetten"
+
+#: includes/class-admin-page.php:151
+msgid "<strong>MCP Connect:</strong> the MCP Adapter plugin is not active, so Claude and other AI apps can't connect to this site right now."
+msgstr "<strong>MCP Connect:</strong> de plugin MCP Adapter is niet actief, dus Claude en andere AI-apps kunnen nu geen verbinding maken met deze site."
+
+#: includes/class-admin-page.php:152
+msgid "<strong>MCP Connect:</strong> the MCP Adapter plugin is not installed, so Claude and other AI apps can't connect to this site right now."
+msgstr "<strong>MCP Connect:</strong> de plugin MCP Adapter is niet geïnstalleerd, dus Claude en andere AI-apps kunnen nu geen verbinding maken met deze site."
+
+#: includes/class-admin-page.php:158
+#: includes/class-admin-page.php:352
+#: includes/class-onboarding.php:126
+msgid "Activate MCP Adapter"
+msgstr "MCP Adapter activeren"
+
+#: includes/class-admin-page.php:158
+#: includes/class-admin-page.php:352
+#: includes/class-onboarding.php:126
+msgid "Install & activate MCP Adapter"
+msgstr "MCP Adapter installeren en activeren"
+
+#: includes/class-admin-page.php:178
+msgid "<strong>MCP Connect:</strong> AI access to this site is paused."
+msgstr "<strong>MCP Connect:</strong> AI-toegang tot deze site is gepauzeerd."
+
+#: includes/class-admin-page.php:180
+#: includes/class-admin-page.php:408
+#: includes/class-admin-page.php:430
+msgid "Manage"
+msgstr "Beheren"
+
+#: includes/class-admin-page.php:190
+msgid "Set up"
+msgstr "Instellen"
+
+#: includes/class-admin-page.php:237
+msgid "Read"
+msgstr "Lezen"
+
+#: includes/class-admin-page.php:238
+msgid "Write"
+msgstr "Schrijven"
+
+#: includes/class-admin-page.php:239
+msgid "Delete"
+msgstr "Verwijderen"
+
+#: includes/class-admin-page.php:240
+msgid "Tool"
+msgstr "Tool"
+
+#: includes/class-admin-page.php:241
+msgid "Resource"
+msgstr "Resource"
+
+#: includes/class-admin-page.php:242
+msgid "Prompt"
+msgstr "Prompt"
+
+#: includes/class-admin-page.php:243
+msgid "Off"
+msgstr "Uit"
+
+#: includes/class-admin-page.php:278
+msgid "This site runs a WordPress version without the Abilities API. Update to WordPress 6.9 or later."
+msgstr "Deze site draait op een WordPress-versie zonder de Abilities API. Werk bij naar WordPress 6.9 of nieuwer."
+
+#: includes/class-admin-page.php:320
+msgid "Offline"
+msgstr "Offline"
+
+#: includes/class-admin-page.php:322
+msgid "The MCP Adapter plugin is not active, so AI apps can't connect."
+msgstr "De plugin MCP Adapter is niet actief, dus AI-apps kunnen geen verbinding maken."
+
+#: includes/class-admin-page.php:323
+msgid "The MCP Adapter plugin is not installed, so AI apps can't connect."
+msgstr "De plugin MCP Adapter is niet geïnstalleerd, dus AI-apps kunnen geen verbinding maken."
+
+#: includes/class-admin-page.php:326
+msgid "Paused"
+msgstr "Gepauzeerd"
+
+#: includes/class-admin-page.php:326
+msgid "Every MCP request is refused until you resume AI access."
+msgstr "Elk MCP-verzoek wordt geweigerd tot je de AI-toegang hervat."
+
+#: includes/class-admin-page.php:328
+msgid "Connected"
+msgstr "Verbonden"
+
+#: includes/class-admin-page.php:330
+msgid "Not connected yet"
+msgstr "Nog niet verbonden"
+
+#: includes/class-admin-page.php:356
+msgid "Run setup"
+msgstr "Installatie starten"
+
+#: includes/class-admin-page.php:365
+msgid "Connect another app"
+msgstr "Nog een app verbinden"
+
+#: includes/class-admin-page.php:372
+msgid "Resume AI access"
+msgstr "AI-toegang hervatten"
+
+#: includes/class-admin-page.php:375
+msgid "Pause AI access? Every MCP request will be refused until you resume it. Logins and settings stay as they are."
+msgstr "AI-toegang pauzeren? Elk MCP-verzoek wordt geweigerd tot je de toegang hervat. Logins en instellingen blijven zoals ze zijn."
+
+#: includes/class-admin-page.php:376
+msgid "Pause AI access"
+msgstr "AI-toegang pauzeren"
+
+#: includes/class-admin-page.php:381
+msgid "Revoke every AI login? All connected AI apps stop working until you create new passwords."
+msgstr "Alle AI-logins intrekken? Alle verbonden AI-apps stoppen met werken tot je nieuwe wachtwoorden aanmaakt."
+
+#: includes/class-admin-page.php:382
+msgid "Revoke all access"
+msgstr "Alle toegang intrekken"
+
+#: includes/class-admin-page.php:389
+#: includes/class-onboarding.php:46
+msgid "MCP Adapter"
+msgstr "MCP Adapter"
+
+#: includes/class-admin-page.php:391
+msgid "Active"
+msgstr "Actief"
+
+#: includes/class-admin-page.php:393
+msgid "Installed, not active"
+msgstr "Geïnstalleerd, niet actief"
+
+#: includes/class-admin-page.php:393
+msgid "Not installed"
+msgstr "Niet geïnstalleerd"
+
+#: includes/class-admin-page.php:397
+#: includes/class-admin-page.php:435
+#: includes/class-admin-page.php:622
+msgid "Connections"
+msgstr "Verbindingen"
+
+#. translators: 1: number of switched-on connections, 2: total number of connections.
+#: includes/class-admin-page.php:402
+#, php-format
+msgid "%1$d active of %2$d"
+msgstr "%1$d van %2$d actief"
+
+#: includes/class-admin-page.php:411
+#: includes/class-admin-page.php:638
+msgid "AI logins"
+msgstr "AI-logins"
+
+#: includes/class-admin-page.php:415
+#: includes/class-admin-page.php:1007
+msgid "None"
+msgstr "Geen"
+
+#: includes/class-admin-page.php:419
+msgid "Abilities switched on"
+msgstr "Vaardigheden ingeschakeld"
+
+#. translators: 1: number of switched-on abilities, 2: total number of abilities.
+#: includes/class-admin-page.php:424
+#, php-format
+msgid "%1$d of %2$d"
+msgstr "%1$d van %2$d"
+
+#: includes/class-admin-page.php:453
+msgid "Switched-off abilities are not registered at all, so no connection can offer them. Everything also runs as the connected WordPress user, so that user's role limits it too."
+msgstr "Uitgeschakelde vaardigheden worden helemaal niet geregistreerd, dus geen enkele verbinding kan ze aanbieden. Alles draait bovendien als de verbonden WordPress-gebruiker, dus de rol van die gebruiker begrenst het ook."
+
+#: includes/class-admin-page.php:456
+msgid "Quick presets:"
+msgstr "Snelle voorinstellingen:"
+
+#: includes/class-admin-page.php:457
+#: includes/class-admin-page.php:1004
+#: includes/class-onboarding.php:144
+#: includes/class-onboarding.php:169
+msgid "Read only"
+msgstr "Alleen lezen"
+
+#: includes/class-admin-page.php:458
+msgid "Read + write, no deleting"
+msgstr "Lezen + schrijven, niet verwijderen"
+
+#: includes/class-admin-page.php:459
+#: includes/class-onboarding.php:146
+#: includes/class-onboarding.php:185
+msgid "Everything"
+msgstr "Alles"
+
+#: includes/class-admin-page.php:460
+msgid "Nothing"
+msgstr "Niets"
+
+#: includes/class-admin-page.php:461
+msgid "Presets only tick boxes. Click Save to apply."
+msgstr "Voorinstellingen vinken alleen vakjes aan. Klik op Opslaan om ze toe te passen."
+
+#: includes/class-admin-page.php:479
+msgid "All in this section"
+msgstr "Alles in deze sectie"
+
+#: includes/class-admin-page.php:513
+msgid "How abilities appear to the AI"
+msgstr "Hoe vaardigheden zichtbaar zijn voor de AI"
+
+#: includes/class-admin-page.php:516
+msgid "MCP Connect abilities"
+msgstr "Vaardigheden van MCP Connect"
+
+#: includes/class-admin-page.php:518
+msgid "List them as named tools on the default connection"
+msgstr "Als losse tools met naam tonen op de standaardverbinding"
+
+#: includes/class-admin-page.php:522
+msgid "Other plugins' abilities"
+msgstr "Vaardigheden van andere plugins"
+
+#: includes/class-admin-page.php:524
+msgid "List exposed tools from WordPress core and other plugins as named tools on the default connection"
+msgstr "Vrijgegeven tools van WordPress zelf en andere plugins als losse tools met naam tonen op de standaardverbinding"
+
+#: includes/class-admin-page.php:525
+msgid "Recommended for both. The AI sees each ability by name, which it uses much more reliably, and you can set approval per tool in Claude. When off, abilities are only reachable through the adapter's generic discover/execute tools. Extra connections always list their abilities by name."
+msgstr "Voor beide aanbevolen. De AI ziet elke vaardigheid bij naam en gebruikt ze zo veel betrouwbaarder, en in Claude kun je per tool goedkeuring instellen. Staat dit uit, dan zijn vaardigheden alleen bereikbaar via de algemene discover/execute-tools van de adapter. Extra verbindingen tonen hun vaardigheden altijd bij naam."
+
+#: includes/class-admin-page.php:531
+msgid "Save changes"
+msgstr "Wijzigingen opslaan"
+
+#: includes/class-admin-page.php:552
+msgid "Abilities from WordPress core and other plugins"
+msgstr "Vaardigheden van WordPress zelf en andere plugins"
+
+#: includes/class-admin-page.php:553
+msgid "Other plugins (and WordPress itself) register their own abilities. <strong>Tools</strong> are actions, <strong>resources</strong> are read-only data the AI can open, and <strong>prompts</strong> are ready-made instructions it can use. Decide whether each is available over MCP; \"Plugin's choice\" keeps what the plugin decided."
+msgstr "Andere plugins (en WordPress zelf) registreren hun eigen vaardigheden. <strong>Tools</strong> zijn acties, <strong>resources</strong> zijn alleen-lezen gegevens die de AI kan openen en <strong>prompts</strong> zijn kant-en-klare instructies die hij kan gebruiken. Bepaal per vaardigheid of die via MCP beschikbaar is; \"Keuze van de plugin\" houdt aan wat de plugin besloot."
+
+#: includes/class-admin-page.php:555
+msgid "No other abilities are registered on this site."
+msgstr "Er zijn geen andere vaardigheden geregistreerd op deze site."
+
+#: includes/class-admin-page.php:560
+#: includes/class-admin-page.php:1187
+msgid "Ability"
+msgstr "Vaardigheid"
+
+#: includes/class-admin-page.php:561
+msgid "Type"
+msgstr "Type"
+
+#: includes/class-admin-page.php:562
+msgid "Description"
+msgstr "Beschrijving"
+
+#: includes/class-admin-page.php:563
+#: includes/class-admin-page.php:589
+msgid "Plugin's choice"
+msgstr "Keuze van de plugin"
+
+#: includes/class-admin-page.php:564
+msgid "Available over MCP"
+msgstr "Beschikbaar via MCP"
+
+#: includes/class-admin-page.php:583
+msgid "Exposed"
+msgstr "Vrijgegeven"
+
+#: includes/class-admin-page.php:583
+msgid "Hidden"
+msgstr "Verborgen"
+
+#: includes/class-admin-page.php:590
+msgid "Expose"
+msgstr "Vrijgeven"
+
+#: includes/class-admin-page.php:591
+msgid "Hide"
+msgstr "Verbergen"
+
+#: includes/class-admin-page.php:629
+#: includes/class-admin-page.php:916
+msgid "Add connection"
+msgstr "Verbinding toevoegen"
+
+#: includes/class-admin-page.php:634
+msgid "Each connection is its own MCP address with its own abilities and rules for who may use it. For example, a read-only address for one app and a full one for another."
+msgstr "Elke verbinding is een eigen MCP-adres met eigen vaardigheden en eigen regels voor wie het mag gebruiken. Bijvoorbeeld een alleen-lezen adres voor de ene app en een volledig adres voor een andere."
+
+#: includes/class-admin-page.php:640
+msgid "WordPress users with an MCP Connect password. Each login's role limits what any connection can do through it."
+msgstr "WordPress-gebruikers met een MCP Connect-wachtwoord. De rol van elke login begrenst wat een verbinding via die login kan doen."
+
+#: includes/class-admin-page.php:644
+msgid "Add login"
+msgstr "Login toevoegen"
+
+#: includes/class-admin-page.php:660
+#: includes/class-admin-page.php:852
+msgid "Connection"
+msgstr "Verbinding"
+
+#: includes/class-admin-page.php:661
+#: includes/class-admin-page.php:940
+msgid "Address"
+msgstr "Adres"
+
+#: includes/class-admin-page.php:663
+#: includes/class-admin-page.php:960
+msgid "Who may connect"
+msgstr "Wie mag verbinden"
+
+#: includes/class-admin-page.php:664
+msgid "Last activity"
+msgstr "Laatste activiteit"
+
+#: includes/class-admin-page.php:666
+#: includes/class-admin-page.php:748
+msgid "Actions"
+msgstr "Acties"
+
+#. translators: %d: number of abilities.
+#: includes/class-admin-page.php:688
+#, php-format
+msgid "All available (%d)"
+msgstr "Alle beschikbare (%d)"
+
+#. translators: %d: number of abilities.
+#: includes/class-admin-page.php:690
+#, php-format
+msgid "Selected (%d)"
+msgstr "Geselecteerd (%d)"
+
+#: includes/class-admin-page.php:699
+msgid "Never"
+msgstr "Nooit"
+
+#: includes/class-admin-page.php:711
+#: includes/class-admin-page.php:780
+#: includes/class-admin-page.php:847
+msgid "Connect an app"
+msgstr "Een app verbinden"
+
+#: includes/class-admin-page.php:719
+msgid "Edit"
+msgstr "Bewerken"
+
+#: includes/class-admin-page.php:738
+msgid "No AI logins yet."
+msgstr "Nog geen AI-logins."
+
+#: includes/class-admin-page.php:745
+#: includes/class-admin-page.php:868
+msgid "Login"
+msgstr "Login"
+
+#: includes/class-admin-page.php:746
+#: includes/class-onboarding.php:275
+msgid "Role"
+msgstr "Rol"
+
+#: includes/class-admin-page.php:747
+msgid "Password last used"
+msgstr "Wachtwoord laatst gebruikt"
+
+#: includes/class-admin-page.php:758
+msgid "(from setup)"
+msgstr "(uit de installatie)"
+
+#. translators: %s: time span, e.g. "5 mins".
+#: includes/class-admin-page.php:766
+#: includes/class-connection.php:284
+#, php-format
+msgid "%s ago"
+msgstr "%s geleden"
+
+#: includes/class-admin-page.php:769
+msgid "Not yet"
+msgstr "Nog niet"
+
+#. translators: %s: username.
+#: includes/class-admin-page.php:792
+#, php-format
+msgid "Create a new password for %s? AI apps using the current one will stop working until you update them."
+msgstr "Een nieuw wachtwoord aanmaken voor %s? AI-apps die het huidige wachtwoord gebruiken, stoppen met werken tot je ze bijwerkt."
+
+#: includes/class-admin-page.php:797
+msgid "New password"
+msgstr "Nieuw wachtwoord"
+
+#. translators: %s: username.
+#: includes/class-admin-page.php:809
+#, php-format
+msgid "Revoke %s? AI apps using this login stop working immediately. The WordPress user itself is kept."
+msgstr "%s intrekken? AI-apps die deze login gebruiken, stoppen direct met werken. De WordPress-gebruiker zelf blijft bestaan."
+
+#: includes/class-admin-page.php:814
+msgid "Revoke"
+msgstr "Intrekken"
+
+#: includes/class-admin-page.php:846
+#: includes/class-admin-page.php:911
+msgid "All connections"
+msgstr "Alle verbindingen"
+
+#. translators: %s: connection name.
+#: includes/class-admin-page.php:861
+#, php-format
+msgid "%s (off)"
+msgstr "%s (uit)"
+
+#: includes/class-admin-page.php:875
+msgid "Show"
+msgstr "Tonen"
+
+#: includes/class-admin-page.php:880
+msgid "Create a login"
+msgstr "Een login aanmaken"
+
+#: includes/class-admin-page.php:894
+#: includes/class-connections.php:117
+msgid "Connection not found."
+msgstr "Verbinding niet gevonden."
+
+#. translators: %s: connection name.
+#: includes/class-admin-page.php:918
+#, php-format
+msgid "Edit connection: %s"
+msgstr "Verbinding bewerken: %s"
+
+#: includes/class-admin-page.php:936
+msgid "Name"
+msgstr "Naam"
+
+#: includes/class-admin-page.php:937
+msgid "e.g. Claude – read only"
+msgstr "bijv. Claude – alleen lezen"
+
+#: includes/class-admin-page.php:943
+msgid "read-only"
+msgstr "alleen-lezen"
+
+#: includes/class-admin-page.php:944
+msgid "Lowercase letters, numbers and dashes. Can't be changed later."
+msgstr "Kleine letters, cijfers en streepjes. Kan later niet worden gewijzigd."
+
+#: includes/class-admin-page.php:951
+msgid "Status"
+msgstr "Status"
+
+#: includes/class-admin-page.php:953
+msgid "Switched on"
+msgstr "Ingeschakeld"
+
+#: includes/class-admin-page.php:955
+msgid "Switching the default connection off removes the MCP Adapter's default address entirely. Only your extra connections stay reachable."
+msgstr "Als je de standaardverbinding uitschakelt, verdwijnt het standaardadres van de MCP Adapter helemaal. Alleen je extra verbindingen blijven bereikbaar."
+
+#: includes/class-admin-page.php:963
+msgid "<strong>MCP Connect logins only</strong> (recommended). Only the passwords created here work."
+msgstr "<strong>Alleen MCP Connect-logins</strong> (aanbevolen). Alleen de wachtwoorden die hier zijn aangemaakt, werken."
+
+#: includes/class-admin-page.php:964
+msgid "These users"
+msgstr "Deze gebruikers"
+
+#: includes/class-admin-page.php:970
+msgid "Users with these roles"
+msgstr "Gebruikers met deze rollen"
+
+#: includes/class-admin-page.php:976
+msgid "<strong>Any logged-in user</strong> with an Application Password (the MCP Adapter's own behaviour)"
+msgstr "<strong>Elke ingelogde gebruiker</strong> met een applicatiewachtwoord (het eigen gedrag van de MCP Adapter)"
+
+#. translators: 1: link to the Abilities tab, 2: number of abilities.
+#: includes/class-admin-page.php:989
+#, php-format
+msgid "The default connection offers every available ability: the ones switched on in the <a href=\"%1$s\">Abilities tab</a> plus exposed abilities from other plugins (%2$d right now). Add a connection to offer a smaller set."
+msgstr "De standaardverbinding biedt elke beschikbare vaardigheid aan: de vaardigheden die zijn ingeschakeld op het <a href=\"%1$s\">tabblad Vaardigheden</a> plus vrijgegeven vaardigheden van andere plugins (nu %2$d). Voeg een verbinding toe om een kleinere set aan te bieden."
+
+#: includes/class-admin-page.php:999
+msgid "All available abilities (follows the Abilities tab)"
+msgstr "Alle beschikbare vaardigheden (volgt het tabblad Vaardigheden)"
+
+#: includes/class-admin-page.php:1000
+msgid "Only the ones ticked below"
+msgstr "Alleen de vaardigheden die hieronder zijn aangevinkt"
+
+#: includes/class-admin-page.php:1003
+msgid "Tick:"
+msgstr "Aanvinken:"
+
+#: includes/class-admin-page.php:1005
+msgid "Read + write"
+msgstr "Lezen + schrijven"
+
+#: includes/class-admin-page.php:1006
+msgid "All"
+msgstr "Alle"
+
+#: includes/class-admin-page.php:1019
+msgid "Only abilities switched on in the Abilities tab (and exposed abilities from other plugins) can be chosen. Extra connections don't include the adapter's generic discover/execute tools, so the AI can only use what's ticked here."
+msgstr "Alleen vaardigheden die zijn ingeschakeld op het tabblad Vaardigheden (en vrijgegeven vaardigheden van andere plugins) kunnen worden gekozen. Extra verbindingen bevatten niet de algemene discover/execute-tools van de adapter, dus de AI kan alleen gebruiken wat hier is aangevinkt."
+
+#: includes/class-admin-page.php:1024
+msgid "Instructions for the AI"
+msgstr "Instructies voor de AI"
+
+#: includes/class-admin-page.php:1027
+msgid "Sent to the AI app when it connects, as guidance for working with this site: house style, what to avoid, which categories to use, and so on."
+msgstr "Wordt naar de AI-app gestuurd zodra die verbinding maakt, als leidraad voor het werken met deze site: huisstijl, wat te vermijden, welke categorieën te gebruiken, enzovoort."
+
+#: includes/class-admin-page.php:1029
+msgid "Reset to the default text"
+msgstr "Terugzetten naar de standaardtekst"
+
+#: includes/class-admin-page.php:1035
+msgid "Create connection"
+msgstr "Verbinding aanmaken"
+
+#: includes/class-admin-page.php:1035
+msgid "Save connection"
+msgstr "Verbinding opslaan"
+
+#: includes/class-admin-page.php:1048
+msgid "Delete this connection? AI apps using its address stop working."
+msgstr "Deze verbinding verwijderen? AI-apps die het adres gebruiken, stoppen met werken."
+
+#: includes/class-admin-page.php:1051
+msgid "Delete connection"
+msgstr "Verbinding verwijderen"
+
+#: includes/class-admin-page.php:1070
+msgid "Content"
+msgstr "Inhoud"
+
+#: includes/class-admin-page.php:1073
+msgid "Protected custom fields"
+msgstr "Beschermde aangepaste velden"
+
+#: includes/class-admin-page.php:1075
+msgid "Allow reading and writing custom fields that start with an underscore"
+msgstr "Lezen en schrijven toestaan van aangepaste velden die met een underscore beginnen"
+
+#: includes/class-admin-page.php:1076
+msgid "Page builders and SEO plugins store their data in these fields (for example <code>_elementor_data</code> or <code>_yoast_wpseo_title</code>). Writing them wrongly can break a page layout, so leave this off unless you need it."
+msgstr "Paginabouwers en SEO-plugins slaan hun gegevens op in deze velden (bijvoorbeeld <code>_elementor_data</code> of <code>_yoast_wpseo_title</code>). Verkeerd schrijven kan de opmaak van een pagina breken, dus laat dit uit tenzij je het nodig hebt."
+
+#: includes/class-admin-page.php:1081
+msgid "Logging"
+msgstr "Logboeken"
+
+#: includes/class-admin-page.php:1084
+msgid "Activity log"
+msgstr "Activiteitenlog"
+
+#: includes/class-admin-page.php:1085
+msgid "Record every change made through abilities (shown in the Activity tab)"
+msgstr "Elke wijziging via vaardigheden vastleggen (zichtbaar op het tabblad Activiteit)"
+
+#: includes/class-admin-page.php:1088
+msgid "Error log"
+msgstr "Foutenlog"
+
+#: includes/class-admin-page.php:1090
+msgid "Write MCP errors (failed tool calls, refused logins) to the PHP error log"
+msgstr "MCP-fouten (mislukte tool-aanroepen, geweigerde logins) naar het PHP-foutenlog schrijven"
+
+#: includes/class-admin-page.php:1091
+msgid "The MCP Adapter does this by default. Useful while troubleshooting; turn it off if it clutters your log."
+msgstr "De MCP Adapter doet dit standaard. Handig bij het oplossen van problemen; zet het uit als het je log vervuilt."
+
+#: includes/class-admin-page.php:1095
+msgid "Request log"
+msgstr "Verzoekenlog"
+
+#: includes/class-admin-page.php:1097
+msgid "Write every MCP request, with timings, to the PHP error log"
+msgstr "Elk MCP-verzoek, met tijdsduur, naar het PHP-foutenlog schrijven"
+
+#: includes/class-admin-page.php:1098
+msgid "Very detailed. Only switch on to diagnose a problem."
+msgstr "Zeer gedetailleerd. Alleen inschakelen om een probleem op te sporen."
+
+#: includes/class-admin-page.php:1103
+msgid "Sessions"
+msgstr "Sessies"
+
+#: includes/class-admin-page.php:1106
+msgid "Sessions per user"
+msgstr "Sessies per gebruiker"
+
+#: includes/class-admin-page.php:1109
+msgid "How many open MCP sessions one login may have at once (each chat or app window opens one). Default 32."
+msgstr "Hoeveel open MCP-sessies één login tegelijk mag hebben (elk chat- of appvenster opent er één). Standaard 32."
+
+#: includes/class-admin-page.php:1113
+msgid "Session timeout"
+msgstr "Sessietime-out"
+
+#: includes/class-admin-page.php:1115
+msgid "hours"
+msgstr "uur"
+
+#: includes/class-admin-page.php:1116
+msgid "Idle sessions expire after this long; the AI app then starts a new one automatically. Default 24."
+msgstr "Inactieve sessies verlopen na deze tijd; de AI-app start dan automatisch een nieuwe. Standaard 24."
+
+#: includes/class-admin-page.php:1121
+msgid "Developer options"
+msgstr "Ontwikkelaarsopties"
+
+#: includes/class-admin-page.php:1124
+msgid "WP-CLI connection"
+msgstr "WP-CLI-verbinding"
+
+#: includes/class-admin-page.php:1126
+msgid "Allow AI apps to connect through <code>wp mcp-adapter serve</code> (local or over SSH)"
+msgstr "AI-apps toestaan te verbinden via <code>wp mcp-adapter serve</code> (lokaal of via SSH)"
+
+#: includes/class-admin-page.php:1130
+msgid "Tool name prefix"
+msgstr "Voorvoegsel voor toolnamen"
+
+#. translators: %s: example tool name.
+#: includes/class-admin-page.php:1138
+#, php-format
+msgid "Put in front of MCP Connect's tool names, e.g. %s. Leave empty for short names like <code>create-post</code>. Changing it renames the tools, so AI apps forget per-tool approval choices."
+msgstr "Wordt vóór de toolnamen van MCP Connect gezet, bijvoorbeeld %s. Laat leeg voor korte namen zoals <code>create-post</code>. Wijzigen hernoemt de tools, waardoor AI-apps de goedkeuringskeuzes per tool vergeten."
+
+#: includes/class-admin-page.php:1149
+msgid "Save settings"
+msgstr "Instellingen opslaan"
+
+#: includes/class-admin-page.php:1167
+msgid "No changes recorded yet. Read-only lookups are not logged."
+msgstr "Nog geen wijzigingen vastgelegd. Alleen-lezen opvragingen worden niet gelogd."
+
+#. translators: 1: number of entries shown, 2: number of stored entries.
+#: includes/class-admin-page.php:1175
+#, php-format
+msgid "Changes made through abilities (read-only lookups are not logged). Showing the latest %1$d of %2$d stored entries."
+msgstr "Wijzigingen via vaardigheden (alleen-lezen opvragingen worden niet gelogd). De nieuwste %1$d van %2$d opgeslagen regels worden getoond."
+
+#: includes/class-admin-page.php:1185
+msgid "When"
+msgstr "Wanneer"
+
+#: includes/class-admin-page.php:1186
+msgid "User"
+msgstr "Gebruiker"
+
+#: includes/class-admin-page.php:1188
+msgid "Item"
+msgstr "Item"
+
+#: includes/class-admin-page.php:1189
+msgid "Input"
+msgstr "Invoer"
+
+#: includes/class-admin-page.php:1214
+msgid "Clear the activity log?"
+msgstr "Het activiteitenlog wissen?"
+
+#: includes/class-admin-page.php:1215
+msgid "Clear log"
+msgstr "Log wissen"
+
+#: includes/class-connection.php:251
+msgid "Waiting for your AI app to connect…"
+msgstr "Wachten tot je AI-app verbinding maakt…"
+
+#: includes/class-connection.php:254
+msgid "An MCP client"
+msgstr "Een MCP-client"
+
+#. translators: 1: AI app name, e.g. Claude, 2: connection name, 3: username, 4: time span, e.g. "5 mins".
+#: includes/class-connection.php:264
+#, php-format
+msgid "%1$s connected to \"%2$s\" as %3$s. Last activity %4$s ago."
+msgstr "%1$s is verbonden met \"%2$s\" als %3$s. Laatste activiteit %4$s geleden."
+
+#. translators: 1: AI app name, e.g. Claude, 2: username, 3: time span, e.g. "5 mins".
+#: includes/class-connection.php:273
+#, php-format
+msgid "%1$s connected as %2$s. Last activity %3$s ago."
+msgstr "%1$s is verbonden als %2$s. Laatste activiteit %3$s geleden."
+
+#: includes/class-connection.php:298
+msgid "Claude Desktop (via mcp-wordpress-remote)"
+msgstr "Claude Desktop (via mcp-wordpress-remote)"
+
+#: includes/class-connection.php:332
+msgid "Unknown connection."
+msgstr "Onbekende verbinding."
+
+#: includes/class-connection.php:340
+msgid "The test needs a password created in the last 30 minutes. Create a new password for this login and try again."
+msgstr "Voor de test is een wachtwoord nodig dat in de afgelopen 30 minuten is aangemaakt. Maak een nieuw wachtwoord aan voor deze login en probeer het opnieuw."
+
+#. translators: %s: technical error message.
+#: includes/class-connection.php:395
+#, php-format
+msgid "Your server could not call its own MCP endpoint (%s). Some hosts block requests from a site to itself, so this does not necessarily mean your AI app can't connect. Try connecting and watch the status line."
+msgstr "Je server kon zijn eigen MCP-endpoint niet aanroepen (%s). Sommige hosts blokkeren verzoeken van een site naar zichzelf, dus dit betekent niet per se dat je AI-app geen verbinding kan maken. Probeer te verbinden en houd de statusregel in de gaten."
+
+#: includes/class-connection.php:408
+msgid "AI access is paused. Resume it on the Overview tab first."
+msgstr "AI-toegang is gepauzeerd. Hervat die eerst op het tabblad Overzicht."
+
+#. translators: %s: username.
+#: includes/class-connection.php:417
+#, php-format
+msgid "The login works, but this connection's access rules don't allow %s. Change \"Who may connect\" for this connection."
+msgstr "De login werkt, maar de toegangsregels van deze verbinding laten %s niet toe. Wijzig \"Wie mag verbinden\" voor deze verbinding."
+
+#. translators: %s: a line of web server configuration.
+#: includes/class-connection.php:427
+#, php-format
+msgid "The login was rejected. Your web server seems to drop the Authorization header before WordPress sees it (common on Apache with PHP-CGI/FastCGI). Add this line to the top of your .htaccess file and test again: %s"
+msgstr "De login is geweigerd. Je webserver lijkt de Authorization-header te laten vallen voordat WordPress hem ziet (gebruikelijk bij Apache met PHP-CGI/FastCGI). Zet deze regel bovenaan je .htaccess-bestand en test opnieuw: %s"
+
+#: includes/class-connection.php:431
+msgid "The login was rejected. A security plugin or firewall may be blocking Application Passwords or REST API access."
+msgstr "De login is geweigerd. Een beveiligingsplugin of firewall blokkeert mogelijk applicatiewachtwoorden of toegang tot de REST API."
+
+#: includes/class-connection.php:441
+msgid "The MCP endpoint was not found. Make sure the MCP Adapter is active and the connection is switched on, then visit Settings → Permalinks and click Save to refresh the URL rules."
+msgstr "Het MCP-endpoint is niet gevonden. Controleer of de MCP Adapter actief is en de verbinding is ingeschakeld, ga dan naar Instellingen → Permalinks en klik op Opslaan om de URL-regels te vernieuwen."
+
+#. translators: %d: HTTP status code.
+#: includes/class-connection.php:450
+#, php-format
+msgid "The endpoint answered with HTTP %d instead of a valid MCP response. A caching, security or firewall layer may be interfering."
+msgstr "Het endpoint antwoordde met HTTP %d in plaats van een geldig MCP-antwoord. Een cache-, beveiligings- of firewalllaag zit mogelijk in de weg."
+
+#. translators: 1: username, 2: number of tools.
+#: includes/class-connection.php:487
+#, php-format
+msgid "It works. Logged in as %1$s and found %2$d tool your AI app will see."
+msgid_plural "It works. Logged in as %1$s and found %2$d tools your AI app will see."
+msgstr[0] "Het werkt. Ingelogd als %1$s en %2$d tool gevonden die je AI-app zal zien."
+msgstr[1] "Het werkt. Ingelogd als %1$s en %2$d tools gevonden die je AI-app zal zien."
+
+#. translators: %s: username.
+#: includes/class-connection.php:495
+#, php-format
+msgid "It works. Logged in as %s."
+msgstr "Het werkt. Ingelogd als %s."
+
+#: includes/class-connection.php:545
+msgid "This site runs on a local or private address. Claude's web and mobile apps connect from Anthropic's servers, so they can't reach it. Use the Claude Desktop, Claude Code or WP-CLI option instead."
+msgstr "Deze site draait op een lokaal of privéadres. De web- en mobiele apps van Claude maken verbinding vanaf de servers van Anthropic en kunnen de site dus niet bereiken. Gebruik in plaats daarvan de optie Claude Desktop, Claude Code of WP-CLI."
+
+#: includes/class-connection.php:548
+msgid "This site does not use HTTPS. Claude's apps need an https:// address, and your login would otherwise travel unencrypted."
+msgstr "Deze site gebruikt geen HTTPS. De apps van Claude hebben een https://-adres nodig, en anders zou je login onversleuteld worden verstuurd."
+
+#: includes/class-connections.php:65
+#: includes/class-connections.php:122
+msgid "Default"
+msgstr "Standaard"
+
+#: includes/class-connections.php:104
+msgid "Choose a different address name (letters, numbers and dashes)."
+msgstr "Kies een andere adresnaam (letters, cijfers en streepjes)."
+
+#. translators: %s: connection address name.
+#: includes/class-connections.php:111
+#, php-format
+msgid "There is already a connection with the address \"%s\"."
+msgstr "Er is al een verbinding met het adres \"%s\"."
+
+#. translators: 1: site name, 2: site URL.
+#: includes/class-connections.php:290
+#, php-format
+msgid "You are connected to the WordPress site \"%1$s\" (%2$s)."
+msgstr "Je bent verbonden met de WordPress-site \"%1$s\" (%2$s)."
+
+#: includes/class-connections.php:294
+msgid "Look things up before changing them: find posts, pages or terms first, then work with their IDs."
+msgstr "Zoek dingen op voordat je ze wijzigt: zoek eerst berichten, pagina's of termen en werk daarna met hun ID's."
+
+#: includes/class-connections.php:295
+msgid "Write post and page content as WordPress block markup. list-block-types and list-block-patterns show what this site supports."
+msgstr "Schrijf de inhoud van berichten en pagina's als WordPress-blokopmaak. list-block-types en list-block-patterns laten zien wat deze site ondersteunt."
+
+#: includes/class-connections.php:296
+msgid "New posts and pages are drafts unless the user asks you to publish."
+msgstr "Nieuwe berichten en pagina's zijn concepten, tenzij de gebruiker vraagt om te publiceren."
+
+#: includes/class-connections.php:297
+msgid "Confirm with the user before trashing or deleting anything."
+msgstr "Overleg met de gebruiker voordat je iets naar de prullenbak verplaatst of verwijdert."
+
+#: includes/class-connections.php:434
+msgid "AI access to this site is paused by an administrator."
+msgstr "AI-toegang tot deze site is door een beheerder gepauzeerd."
+
+#: includes/class-connections.php:442
+msgid "This user is not allowed to use this MCP connection. An administrator can change who may connect in Tools → MCP Connect → Connections."
+msgstr "Deze gebruiker mag deze MCP-verbinding niet gebruiken. Een beheerder kan instellen wie mag verbinden onder Gereedschap → MCP Connect → Verbindingen."
+
+#: includes/class-connections.php:457
+msgid "Any logged-in user"
+msgstr "Elke ingelogde gebruiker"
+
+#. translators: %s: comma-separated usernames.
+#: includes/class-connections.php:468
+#, php-format
+msgid "Users: %s"
+msgstr "Gebruikers: %s"
+
+#: includes/class-connections.php:469
+msgid "Nobody (no users chosen)"
+msgstr "Niemand (geen gebruikers gekozen)"
+
+#. translators: %s: comma-separated role names.
+#: includes/class-connections.php:480
+#, php-format
+msgid "Roles: %s"
+msgstr "Rollen: %s"
+
+#: includes/class-connections.php:481
+msgid "Nobody (no roles chosen)"
+msgstr "Niemand (geen rollen gekozen)"
+
+#: includes/class-connections.php:483
+msgid "MCP Connect logins only"
+msgstr "Alleen MCP Connect-logins"
+
+#: includes/class-helpers.php:77
+msgid "No post, page or item found with that ID."
+msgstr "Geen bericht, pagina of item gevonden met dat ID."
+
+#. translators: %s: comma-separated list of custom field names.
+#: includes/class-helpers.php:225
+#, php-format
+msgid "These custom fields were not saved because they are protected or not editable: %s. Protected (underscore) fields can be allowed in Tools → MCP Connect → Settings."
+msgstr "Deze aangepaste velden zijn niet opgeslagen omdat ze beschermd of niet bewerkbaar zijn: %s. Beschermde velden (met underscore) kun je toestaan onder Gereedschap → MCP Connect → Instellingen."
+
+#. translators: %s: taxonomy name.
+#: includes/class-helpers.php:250
+#, php-format
+msgid "The taxonomy \"%s\" does not exist for this post type."
+msgstr "De taxonomie \"%s\" bestaat niet voor dit berichttype."
+
+#. translators: %s: taxonomy name.
+#: includes/class-helpers.php:260
+#, php-format
+msgid "You are not allowed to assign %s terms."
+msgstr "Je hebt geen toestemming om %s-termen toe te wijzen."
+
+#. translators: 1: taxonomy name, 2: term ID.
+#: includes/class-helpers.php:282
+#, php-format
+msgid "There is no %1$s term with ID %2$d."
+msgstr "Er is geen %1$s-term met ID %2$d."
+
+#. translators: 1: taxonomy name, 2: term name.
+#: includes/class-helpers.php:288
+#, php-format
+msgid "The %1$s term \"%2$s\" does not exist and you are not allowed to create new ones."
+msgstr "De %1$s-term \"%2$s\" bestaat niet en je hebt geen toestemming om nieuwe aan te maken."
+
+#. translators: Placeholder shown instead of a username in copy-ready settings. Keep it short, uppercase, without spaces.
+#: includes/class-instructions.php:30
+msgid "USERNAME"
+msgstr "GEBRUIKERSNAAM"
+
+#. translators: Placeholder shown instead of the application password in copy-ready settings. Keep it uppercase, without spaces.
+#: includes/class-instructions.php:32
+msgid "APPLICATION-PASSWORD"
+msgstr "APPLICATIEWACHTWOORD"
+
+#: includes/class-instructions.php:86
+msgid "<strong>This connection is switched off.</strong> Switch it on in the Connections tab before connecting."
+msgstr "<strong>Deze verbinding staat uit.</strong> Schakel haar in op het tabblad Verbindingen voordat je verbinding maakt."
+
+#. translators: 1: username, 2: who may connect, e.g. "MCP Connect logins only".
+#: includes/class-instructions.php:94
+#, php-format
+msgid "<strong>%1$s is not allowed to use this connection</strong> (%2$s). Change \"Who may connect\" or pick another login."
+msgstr "<strong>%1$s mag deze verbinding niet gebruiken</strong> (%2$s). Wijzig \"Wie mag verbinden\" of kies een andere login."
+
+#: includes/class-instructions.php:105
+msgid "Create a login first, then come back here for ready-to-paste details."
+msgstr "Maak eerst een login aan en kom dan hier terug voor gegevens die je direct kunt plakken."
+
+#. translators: %s: username.
+#: includes/class-instructions.php:113
+#, php-format
+msgid "<strong>The password for %s is no longer shown</strong> (only for 30 minutes after it's created). To connect another app, create a new password. Apps using the old password will need the new one too."
+msgstr "<strong>Het wachtwoord van %s wordt niet meer getoond</strong> (alleen de eerste 30 minuten na het aanmaken). Maak een nieuw wachtwoord aan om nog een app te verbinden. Apps die het oude wachtwoord gebruiken, hebben dan ook het nieuwe nodig."
+
+#. translators: %s: username.
+#: includes/class-instructions.php:133
+#, php-format
+msgid "Create a new password for %s"
+msgstr "Een nieuw wachtwoord aanmaken voor %s"
+
+#. translators: %s: username.
+#: includes/class-instructions.php:145
+#, php-format
+msgid "Treat these details like a password. Anyone who has them can act as <strong>%s</strong> within the abilities this connection allows."
+msgstr "Behandel deze gegevens als een wachtwoord. Iedereen die ze heeft, kan optreden als <strong>%s</strong> binnen de vaardigheden die deze verbinding toestaat."
+
+#: includes/class-instructions.php:157
+msgid "Claude (web, desktop & mobile)"
+msgstr "Claude (web, desktop en mobiel)"
+
+#: includes/class-instructions.php:158
+msgid "Claude Desktop (local config)"
+msgstr "Claude Desktop (lokale configuratie)"
+
+#: includes/class-instructions.php:159
+msgid "Claude Code"
+msgstr "Claude Code"
+
+#: includes/class-instructions.php:160
+msgid "WP-CLI (local or SSH)"
+msgstr "WP-CLI (lokaal of via SSH)"
+
+#: includes/class-instructions.php:161
+msgid "Other MCP apps"
+msgstr "Andere MCP-apps"
+
+#: includes/class-instructions.php:169
+msgid "In Claude, open <strong>Settings → Connectors</strong> and choose <strong>Add custom connector</strong>."
+msgstr "Open in Claude <strong>Settings → Connectors</strong> (Instellingen → Connectors) en kies <strong>Add custom connector</strong> (Aangepaste connector toevoegen)."
+
+#: includes/class-instructions.php:170
+msgid "Name:"
+msgstr "Naam:"
+
+#: includes/class-instructions.php:171
+msgid "Remote MCP server URL:"
+msgstr "URL van de externe MCP-server:"
+
+#: includes/class-instructions.php:172
+msgid "Under the authentication settings, add a <strong>request header</strong> (do not use OAuth):"
+msgstr "Voeg bij de authenticatie-instellingen een <strong>request header</strong> toe (gebruik geen OAuth):"
+
+#: includes/class-instructions.php:173
+msgid "Header name"
+msgstr "Naam van de header"
+
+#: includes/class-instructions.php:173
+msgid "value"
+msgstr "waarde"
+
+#: includes/class-instructions.php:174
+msgid "Click <strong>Add</strong>, then turn the connector on in a chat from the tools menu. It works on claude.ai, the desktop app and the mobile apps."
+msgstr "Klik op <strong>Add</strong> (Toevoegen) en zet de connector daarna in een chat aan via het toolsmenu. Het werkt op claude.ai, in de desktop-app en in de mobiele apps."
+
+#: includes/class-instructions.php:176
+msgid "On Team and Enterprise plans an organisation owner adds custom connectors first."
+msgstr "Bij Team- en Enterprise-abonnementen voegt een eigenaar van de organisatie eerst aangepaste connectors toe."
+
+#. translators: %s: link to nodejs.org.
+#: includes/class-instructions.php:185
+#, php-format
+msgid "Runs a small connector on your own computer, so it also works for local sites and sites that aren't on the public internet. Needs %s installed."
+msgstr "Draait een kleine connector op je eigen computer, zodat het ook werkt voor lokale sites en sites die niet op het openbare internet staan. Hiervoor moet %s geïnstalleerd zijn."
+
+#: includes/class-instructions.php:193
+msgid "In Claude Desktop, open <strong>Settings → Developer → Edit Config</strong>."
+msgstr "Open in Claude Desktop <strong>Settings → Developer → Edit Config</strong> (Instellingen → Ontwikkelaar → Configuratie bewerken)."
+
+#: includes/class-instructions.php:194
+msgid "Paste this into <code>claude_desktop_config.json</code> (if the file already has an <code>mcpServers</code> section, add just the inner entry):"
+msgstr "Plak dit in <code>claude_desktop_config.json</code> (als het bestand al een sectie <code>mcpServers</code> heeft, voeg dan alleen het binnenste item toe):"
+
+#: includes/class-instructions.php:197
+msgid "Save and restart Claude Desktop."
+msgstr "Sla op en start Claude Desktop opnieuw."
+
+#: includes/class-instructions.php:202
+msgid "Run this in your terminal:"
+msgstr "Voer dit uit in je terminal:"
+
+#: includes/class-instructions.php:204
+msgid "Add <code>--scope user</code> to make it available in all your projects."
+msgstr "Voeg <code>--scope user</code> toe om het in al je projecten beschikbaar te maken."
+
+#: includes/class-instructions.php:209
+msgid "The WP-CLI connection is switched off in the Settings tab."
+msgstr "De WP-CLI-verbinding staat uit op het tabblad Instellingen."
+
+#: includes/class-instructions.php:211
+msgid "For developers: the AI app starts WordPress itself through WP-CLI, with no web request, password or HTTPS involved. Use it when Claude Desktop or Claude Code runs on the same machine as the site (local development), or over SSH."
+msgstr "Voor ontwikkelaars: de AI-app start WordPress zelf via WP-CLI, zonder webverzoek, wachtwoord of HTTPS. Gebruik dit als Claude Desktop of Claude Code op dezelfde machine draait als de site (lokale ontwikkeling), of via SSH."
+
+#. translators: %s: link to wp-cli.org.
+#: includes/class-instructions.php:217
+#, php-format
+msgid "<strong>Same machine</strong> (needs %s):"
+msgstr "<strong>Zelfde machine</strong> (vereist %s):"
+
+#: includes/class-instructions.php:225
+msgid "<strong>Over SSH</strong> (replace <code>USER@YOUR-SERVER</code>; needs key-based SSH login):"
+msgstr "<strong>Via SSH</strong> (vervang <code>USER@YOUR-SERVER</code>; vereist inloggen met een SSH-sleutel):"
+
+#: includes/class-instructions.php:227
+msgid "Anyone who can run WP-CLI already controls the site, so this route skips the password and the \"Who may connect\" rules. The abilities this connection allows and the user's role still apply."
+msgstr "Wie WP-CLI kan uitvoeren, heeft de site al in handen, dus deze route slaat het wachtwoord en de regels voor \"Wie mag verbinden\" over. De vaardigheden die deze verbinding toestaat en de rol van de gebruiker gelden nog steeds."
+
+#: includes/class-instructions.php:231
+msgid "Any app that supports remote MCP servers over HTTP with a custom header (Streamable HTTP transport):"
+msgstr "Elke app die externe MCP-servers via HTTP met een aangepaste header ondersteunt (Streamable HTTP-transport):"
+
+#: includes/class-instructions.php:233
+msgid "Server URL"
+msgstr "Server-URL"
+
+#: includes/class-instructions.php:234
+msgid "Header"
+msgstr "Header"
+
+#: includes/class-instructions.php:235
+#: includes/class-onboarding.php:274
+msgid "Username"
+msgstr "Gebruikersnaam"
+
+#: includes/class-instructions.php:236
+msgid "Application password"
+msgstr "Applicatiewachtwoord"
+
+#: includes/class-instructions.php:242
+msgid "Test the connection from this server"
+msgstr "De verbinding testen vanaf deze server"
+
+#: includes/class-instructions.php:243
+msgid "Checks that the endpoint answers and the login works, the way your AI app will call it."
+msgstr "Controleert of het endpoint antwoordt en de login werkt, op dezelfde manier als je AI-app het aanroept."
+
+#: includes/class-instructions.php:286
+#: includes/class-instructions.php:301
+msgid "Copy"
+msgstr "Kopiëren"
+
+#: includes/class-logins.php:97
+msgid "Application Passwords are disabled for this user (a security plugin may be blocking them)."
+msgstr "Applicatiewachtwoorden zijn uitgeschakeld voor deze gebruiker (een beveiligingsplugin blokkeert ze mogelijk)."
+
+#: includes/class-logins.php:98
+msgid "Application Passwords are not available on this site. WordPress only allows them over HTTPS, and a security plugin may also turn them off."
+msgstr "Applicatiewachtwoorden zijn niet beschikbaar op deze site. WordPress staat ze alleen toe via HTTPS, en een beveiligingsplugin kan ze ook uitzetten."
+
+#: includes/class-logins.php:198
+msgid "No role"
+msgstr "Geen rol"
+
+#: includes/class-onboarding.php:47
+msgid "Choose what your AI may do"
+msgstr "Kies wat je AI mag doen"
+
+#: includes/class-onboarding.php:48
+msgid "Create a login for your AI"
+msgstr "Maak een login voor je AI"
+
+#: includes/class-onboarding.php:49
+msgid "Connect your AI app"
+msgstr "Verbind je AI-app"
+
+#. translators: %s: site name.
+#: includes/class-onboarding.php:58
+#, php-format
+msgid "Connect Claude (or another AI app that speaks MCP) to <strong>%s</strong> in a few steps. You stay in control: every action can be switched on or off later."
+msgstr "Verbind Claude (of een andere AI-app die MCP spreekt) in een paar stappen met <strong>%s</strong>. Jij houdt de controle: elke actie kun je later aan- of uitzetten."
+
+#: includes/class-onboarding.php:81
+msgid "(done)"
+msgstr "(klaar)"
+
+#: includes/class-onboarding.php:95
+msgid "Go to the MCP Connect overview"
+msgstr "Naar het overzicht van MCP Connect"
+
+#: includes/class-onboarding.php:98
+msgid "Skip setup and go to the overview"
+msgstr "Installatie overslaan en naar het overzicht gaan"
+
+#: includes/class-onboarding.php:114
+msgid "Active. It provides the connection point (MCP endpoint) your AI app talks to."
+msgstr "Actief. Deze plugin levert het verbindingspunt (MCP-endpoint) waarmee je AI-app praat."
+
+#: includes/class-onboarding.php:122
+msgid "The MCP Adapter is the official WordPress plugin that lets AI apps talk to your site using the Model Context Protocol (MCP). MCP Connect needs it and decides what AI apps are allowed to do."
+msgstr "De MCP Adapter is de officiële WordPress-plugin waarmee AI-apps via het Model Context Protocol (MCP) met je site praten. MCP Connect heeft hem nodig en bepaalt wat AI-apps mogen doen."
+
+#: includes/class-onboarding.php:130
+msgid "Ask a site administrator to install and activate the <strong>MCP Adapter</strong> plugin."
+msgstr "Vraag een sitebeheerder om de plugin <strong>MCP Adapter</strong> te installeren en te activeren."
+
+#: includes/class-onboarding.php:145
+msgid "Read and write, no deleting"
+msgstr "Lezen en schrijven, niet verwijderen"
+
+#: includes/class-onboarding.php:149
+msgid "Custom"
+msgstr "Aangepast"
+
+#: includes/class-onboarding.php:149
+msgid "Custom selection"
+msgstr "Aangepaste selectie"
+
+#: includes/class-onboarding.php:154
+msgid "Fine-tune individual abilities"
+msgstr "Afzonderlijke vaardigheden verfijnen"
+
+#. translators: %d: number of abilities.
+#: includes/class-onboarding.php:163
+#, php-format
+msgid "%d ability."
+msgid_plural "%d abilities."
+msgstr[0] "%d vaardigheid."
+msgstr[1] "%d vaardigheden."
+
+#: includes/class-onboarding.php:169
+msgid "Recommended to start"
+msgstr "Aanbevolen om mee te beginnen"
+
+#: includes/class-onboarding.php:171
+msgid "Your AI can look things up (posts, pages, media, comments, settings) but can't change anything."
+msgstr "Je AI kan dingen opzoeken (berichten, pagina's, media, reacties, instellingen) maar niets wijzigen."
+
+#: includes/class-onboarding.php:177
+msgid "Read and write"
+msgstr "Lezen en schrijven"
+
+#: includes/class-onboarding.php:179
+msgid "Also create and edit posts, pages, media, terms, comments and menus. Nothing can be deleted."
+msgstr "Ook berichten, pagina's, media, termen, reacties en menu's maken en bewerken. Er kan niets worden verwijderd."
+
+#: includes/class-onboarding.php:187
+msgid "Includes trashing and deleting content and deactivating plugins."
+msgstr "Inclusief inhoud naar de prullenbak verplaatsen en verwijderen, en plugins deactiveren."
+
+#: includes/class-onboarding.php:192
+msgid "Whatever you pick, the AI can never do more than the WordPress user from the next step is allowed to. You can switch individual abilities on or off later."
+msgstr "Wat je ook kiest, de AI kan nooit meer dan de WordPress-gebruiker uit de volgende stap mag. Je kunt afzonderlijke vaardigheden later aan- of uitzetten."
+
+#: includes/class-onboarding.php:193
+msgid "Save and continue"
+msgstr "Opslaan en doorgaan"
+
+#. translators: 1: username, 2: role name.
+#: includes/class-onboarding.php:213
+#, php-format
+msgid "Your AI acts as <strong>%1$s</strong> (%2$s)."
+msgstr "Je AI handelt als <strong>%1$s</strong> (%2$s)."
+
+#: includes/class-onboarding.php:231
+msgid "Create a new password"
+msgstr "Een nieuw wachtwoord aanmaken"
+
+#: includes/class-onboarding.php:267
+msgid "Your AI app logs in with an <strong>Application Password</strong>: a separate password that only works for API access and can be revoked at any time without touching anyone's normal login."
+msgstr "Je AI-app logt in met een <strong>applicatiewachtwoord</strong>: een apart wachtwoord dat alleen werkt voor API-toegang en dat je altijd kunt intrekken zonder iemands normale login te raken."
+
+#: includes/class-onboarding.php:271
+msgid "<strong>Create a dedicated user</strong> (recommended). Everything the AI does shows up under this name, and its role sets the limits."
+msgstr "<strong>Een aparte gebruiker aanmaken</strong> (aanbevolen). Alles wat de AI doet, verschijnt onder deze naam, en de rol bepaalt de grenzen."
+
+#: includes/class-onboarding.php:277
+msgid "Editor: manages all posts, pages, media and comments"
+msgstr "Redacteur: beheert alle berichten, pagina's, media en reacties"
+
+#: includes/class-onboarding.php:278
+msgid "Author: only their own posts"
+msgstr "Auteur: alleen eigen berichten"
+
+#: includes/class-onboarding.php:280
+msgid "Administrator: needed for site settings and plugins"
+msgstr "Beheerder: nodig voor site-instellingen en plugins"
+
+#. translators: %s: the current user's username.
+#: includes/class-onboarding.php:292
+#, php-format
+msgid "<strong>Use my own account</strong> (%s). Simpler, but the AI gets all of your permissions."
+msgstr "<strong>Mijn eigen account gebruiken</strong> (%s). Eenvoudiger, maar de AI krijgt al je rechten."
+
+#: includes/class-onboarding.php:301
+msgid "Site settings and plugin abilities only work for administrators. Editor is the safe choice for content work."
+msgstr "Vaardigheden voor site-instellingen en plugins werken alleen voor beheerders. Redacteur is de veilige keuze voor werk aan inhoud."
+
+#: includes/class-onboarding.php:302
+msgid "Create login"
+msgstr "Login aanmaken"
+
+#: includes/class-registry.php:38
+msgid "Posts & pages"
+msgstr "Berichten & pagina's"
+
+#: includes/class-registry.php:39
+msgid "Posts, pages and custom post types: find, read, create, update, trash, restore, delete and revisions."
+msgstr "Berichten, pagina's en aangepaste berichttypes: zoeken, lezen, maken, bijwerken, naar prullenbak, terugzetten, verwijderen en revisies."
+
+#: includes/class-registry.php:42
+msgid "Media library"
+msgstr "Mediabibliotheek"
+
+#: includes/class-registry.php:43
+msgid "Find, upload, edit and delete media files."
+msgstr "Mediabestanden zoeken, uploaden, bewerken en verwijderen."
+
+#: includes/class-registry.php:46
+msgid "Categories, tags & taxonomies"
+msgstr "Categorieën, tags & taxonomieën"
+
+#: includes/class-registry.php:47
+msgid "Find, create, update and delete terms."
+msgstr "Termen zoeken, maken, bijwerken en verwijderen."
+
+#: includes/class-registry.php:50
+msgid "Comments"
+msgstr "Reacties"
+
+#: includes/class-registry.php:51
+msgid "Find, moderate, reply to and delete comments."
+msgstr "Reacties zoeken, modereren, beantwoorden en verwijderen."
+
+#: includes/class-registry.php:54
+msgid "Menus"
+msgstr "Menu's"
+
+#: includes/class-registry.php:55
+msgid "Classic navigation menus. Block themes store navigation as wp_navigation posts (see Posts & pages)."
+msgstr "Klassieke navigatiemenu's. Blokthema's slaan navigatie op als wp_navigation-berichten (zie Berichten & pagina's)."
+
+#: includes/class-registry.php:58
+msgid "Users"
+msgstr "Gebruikers"
+
+#: includes/class-registry.php:59
+msgid "Look up user accounts."
+msgstr "Gebruikersaccounts opzoeken."
+
+#: includes/class-registry.php:62
+msgid "Site settings"
+msgstr "Site-instellingen"
+
+#: includes/class-registry.php:63
+msgid "Read and change general site settings."
+msgstr "Algemene site-instellingen lezen en wijzigen."
+
+#: includes/class-registry.php:66
+msgid "Plugins & themes"
+msgstr "Plugins & thema's"
+
+#: includes/class-registry.php:67
+msgid "List plugins and themes, activate and deactivate plugins."
+msgstr "Plugins en thema's tonen, plugins activeren en deactiveren."
+
+#: includes/class-registry.php:70
+msgid "Block editor reference"
+msgstr "Naslag blokeditor"
+
+#: includes/class-registry.php:71
+msgid "Look up registered blocks and patterns so content can be written as valid block markup."
+msgstr "Geregistreerde blokken en patronen opzoeken, zodat inhoud als geldige blokopmaak kan worden geschreven."
+
+#: includes/class-schema.php:114
+msgid "Results per page (1-100)."
+msgstr "Resultaten per pagina (1-100)."
+
+#: includes/class-schema.php:128
+msgid "Page number, starting at 1."
+msgstr "Paginanummer, beginnend bij 1."
+
+#: includes/class-updater.php:152
+msgid "No published release found on GitHub yet."
+msgstr "Nog geen gepubliceerde release gevonden op GitHub."
+
+#. translators: %d: HTTP status code.
+#: includes/class-updater.php:158
+#, php-format
+msgid "GitHub answered with HTTP %d."
+msgstr "GitHub antwoordde met HTTP %d."
+
+#: includes/class-updater.php:163
+msgid "GitHub returned an unexpected response."
+msgstr "GitHub gaf een onverwacht antwoord."
+
+#. translators: %s: Git tag name.
+#: includes/class-updater.php:110
+#: includes/class-updater.php:169
+#, php-format
+msgid "The latest release tag \"%s\" is not a version number."
+msgstr "De tag \"%s\" van de nieuwste release is geen versienummer."
+
+#: includes/class-updater.php:488
+msgid "The update package does not contain MCP Connect."
+msgstr "Het updatepakket bevat MCP Connect niet."
+
+#: includes/class-updater.php:493
+msgid "Could not prepare the MCP Connect update folder."
+msgstr "De updatemap van MCP Connect kon niet worden voorbereid."
+
+#: includes/class-updater.php:529
+msgid "Check for updates"
+msgstr "Controleren op updates"
+
+#: includes/class-updater.php:530
+#: includes/class-updater.php:670
+msgid "Releases on GitHub"
+msgstr "Releases op GitHub"
+
+#: includes/class-updater.php:571
+msgid "<strong>MCP Connect:</strong> could not check for updates."
+msgstr "<strong>MCP Connect:</strong> kon niet controleren op updates."
+
+#. translators: 1: new version number, 2: installed version number.
+#: includes/class-updater.php:580
+#, php-format
+msgid "<strong>MCP Connect %1$s is available</strong> (you have %2$s)."
+msgstr "<strong>MCP Connect %1$s is beschikbaar</strong> (je hebt %2$s)."
+
+#: includes/class-updater.php:587
+#: includes/class-updater.php:652
+msgid "Go to Updates"
+msgstr "Naar Updates"
+
+#. translators: %s: version number.
+#: includes/class-updater.php:595
+#, php-format
+msgid "<strong>MCP Connect</strong> is up to date (version %s)."
+msgstr "<strong>MCP Connect</strong> is up-to-date (versie %s)."
+
+#: includes/class-updater.php:640
+msgid "Updates"
+msgstr "Updates"
+
+#: includes/class-updater.php:643
+msgid "Installed version"
+msgstr "Geïnstalleerde versie"
+
+#: includes/class-updater.php:647
+msgid "Latest release"
+msgstr "Nieuwste release"
+
+#: includes/class-updater.php:652
+msgid "Update available."
+msgstr "Update beschikbaar."
+
+#: includes/class-updater.php:654
+msgid "You're up to date."
+msgstr "Je bent up-to-date."
+
+#: includes/class-updater.php:659
+msgid "Not checked yet."
+msgstr "Nog niet gecontroleerd."
+
+#. translators: %s: time span, e.g. "5 mins".
+#: includes/class-updater.php:665
+#, php-format
+msgid "(checked %s ago)"
+msgstr "(%s geleden gecontroleerd)"
+
+#: includes/class-updater.php:669
+msgid "Check for updates now"
+msgstr "Nu controleren op updates"
+
+#. translators: %s: link to the GitHub repository.
+#: includes/class-updater.php:676
+#, php-format
+msgid "Updates come from %s. WordPress checks twice a day and shows new versions under Dashboard → Updates like any other plugin."
+msgstr "Updates komen van %s. WordPress controleert twee keer per dag en toont nieuwe versies onder Dashboard → Updates, net als bij andere plugins."
+
+#: includes/class-updater.php:687
+msgid "Automatic updates"
+msgstr "Automatische updates"
+
+#: includes/class-updater.php:693
+msgid "On."
+msgstr "Aan."
+
+#: includes/class-updater.php:693
+msgid "New releases install automatically in the background."
+msgstr "Nieuwe releases worden automatisch op de achtergrond geïnstalleerd."
+
+#: includes/class-updater.php:694
+msgid "Turn off"
+msgstr "Uitzetten"
+
+#: includes/class-updater.php:696
+msgid "Off. You install new releases yourself from Dashboard → Updates."
+msgstr "Uit. Je installeert nieuwe releases zelf via Dashboard → Updates."
+
+#: includes/class-updater.php:697
+msgid "Turn on"
+msgstr "Aanzetten"
+
+#: mcp-connect.php:69
+msgid "<strong>MCP Connect</strong> needs WordPress 6.9 or later (it relies on the Abilities API)."
+msgstr "<strong>MCP Connect</strong> vereist WordPress 6.9 of nieuwer (het maakt gebruik van de Abilities API)."
+
+#: includes/class-updater.php:155
+msgid "GitHub's rate limit for this server was reached. MCP Connect will try again later."
+msgstr "De limiet van GitHub voor deze server is bereikt. MCP Connect probeert het later opnieuw."
+
+#. translators: %s: file name.
+#: includes/class-updater.php:181
+#, php-format
+msgid "The latest release has no %s attached yet."
+msgstr "Aan de nieuwste release is nog geen %s toegevoegd."

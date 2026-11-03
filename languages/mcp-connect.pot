@@ -1,0 +1,2395 @@
+# Copyright (C) 2026 Aron & Sharon
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: MCP Connect 1.1.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/mcp-connect\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-03T14:08:01+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mcp-connect\n"
+
+#. Plugin Name of the plugin
+#: mcp-connect.php
+#: includes/class-admin-page.php:52
+#: includes/class-admin-page.php:274
+#: includes/class-updater.php:448
+msgid "MCP Connect"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: mcp-connect.php
+msgid "https://github.com/aronprins/mcp-connect"
+msgstr ""
+
+#. Description of the plugin
+#: mcp-connect.php
+msgid "Connect Claude and other AI apps to WordPress through the MCP Adapter. Guided setup, 35 abilities with their own on/off switches, multiple connections with their own access rules, and full control over the adapter's settings."
+msgstr ""
+
+#. Author of the plugin
+#: mcp-connect.php
+#: includes/class-updater.php:451
+msgid "Aron & Sharon"
+msgstr ""
+
+#. Author URI of the plugin
+#: mcp-connect.php
+msgid "https://aronandsharon.com"
+msgstr ""
+
+#: includes/abilities/class-comments.php:29
+msgid "Find comments"
+msgstr ""
+
+#: includes/abilities/class-comments.php:30
+msgid "Lists or searches comments, e.g. everything waiting for moderation."
+msgstr ""
+
+#: includes/abilities/class-comments.php:33
+msgid "Comment status."
+msgstr ""
+
+#: includes/abilities/class-comments.php:34
+msgid "Only comments on this post ID."
+msgstr ""
+
+#: includes/abilities/class-comments.php:35
+#: includes/abilities/class-content.php:79
+#: includes/abilities/class-media.php:41
+#: includes/abilities/class-taxonomies.php:50
+msgid "Text to search for."
+msgstr ""
+
+#: includes/abilities/class-comments.php:47
+msgid "Moderate comment"
+msgstr ""
+
+#: includes/abilities/class-comments.php:48
+msgid "Approves, unapproves, marks as spam, trashes or restores a comment."
+msgstr ""
+
+#: includes/abilities/class-comments.php:52
+#: includes/abilities/class-comments.php:82
+msgid "ID of the comment."
+msgstr ""
+
+#: includes/abilities/class-comments.php:53
+msgid "What to do."
+msgstr ""
+
+#: includes/abilities/class-comments.php:62
+msgid "Reply to comment"
+msgstr ""
+
+#: includes/abilities/class-comments.php:63
+msgid "Posts an approved reply to a comment as the connected user."
+msgstr ""
+
+#: includes/abilities/class-comments.php:67
+msgid "ID of the comment to reply to."
+msgstr ""
+
+#: includes/abilities/class-comments.php:68
+msgid "Reply text."
+msgstr ""
+
+#: includes/abilities/class-comments.php:79
+msgid "Permanently delete comment"
+msgstr ""
+
+#: includes/abilities/class-comments.php:80
+msgid "Permanently deletes a comment, skipping the trash. This cannot be undone."
+msgstr ""
+
+#: includes/abilities/class-comments.php:168
+#: includes/abilities/class-comments.php:209
+#: includes/abilities/class-comments.php:250
+msgid "Comment not found."
+msgstr ""
+
+#: includes/abilities/class-comments.php:191
+msgid "Unknown moderation action."
+msgstr ""
+
+#: includes/abilities/class-comments.php:195
+msgid "The comment could not be updated."
+msgstr ""
+
+#: includes/abilities/class-comments.php:218
+msgid "The reply is empty."
+msgstr ""
+
+#: includes/abilities/class-comments.php:236
+msgid "The reply could not be saved."
+msgstr ""
+
+#: includes/abilities/class-comments.php:253
+msgid "The comment could not be deleted."
+msgstr ""
+
+#: includes/abilities/class-content.php:29
+#: includes/abilities/class-media.php:28
+msgid "Title."
+msgstr ""
+
+#: includes/abilities/class-content.php:30
+msgid "Full content. For the block editor use block markup (<!-- wp:paragraph --><p>…</p><!-- /wp:paragraph -->)."
+msgstr ""
+
+#: includes/abilities/class-content.php:31
+msgid "Excerpt."
+msgstr ""
+
+#: includes/abilities/class-content.php:32
+msgid "Status. Publishing needs the publish capability for the post type."
+msgstr ""
+
+#: includes/abilities/class-content.php:33
+msgid "URL slug."
+msgstr ""
+
+#: includes/abilities/class-content.php:34
+msgid "Publish date in site time, format YYYY-MM-DD HH:MM:SS. A future date with status \"future\" schedules the post."
+msgstr ""
+
+#: includes/abilities/class-content.php:35
+msgid "Parent ID for hierarchical types such as pages. 0 for none."
+msgstr ""
+
+#: includes/abilities/class-content.php:36
+msgid "Menu order."
+msgstr ""
+
+#: includes/abilities/class-content.php:37
+#: includes/abilities/class-content.php:80
+msgid "Author user ID."
+msgstr ""
+
+#: includes/abilities/class-content.php:38
+msgid "Page template file or block template slug. Empty string for the default template."
+msgstr ""
+
+#: includes/abilities/class-content.php:39
+msgid "Attachment ID for the featured image. 0 removes it."
+msgstr ""
+
+#: includes/abilities/class-content.php:42
+msgid "Terms keyed by taxonomy, e.g. {\"category\": [\"News\"], \"post_tag\": [\"launch\", 12]}. Values are term IDs or names; new names are created. Replaces existing terms for each taxonomy given."
+msgstr ""
+
+#: includes/abilities/class-content.php:50
+msgid "Custom fields as key => value. A null value deletes the field."
+msgstr ""
+
+#: includes/abilities/class-content.php:57
+msgid "List post types"
+msgstr ""
+
+#: includes/abilities/class-content.php:58
+msgid "Lists the post types (posts, pages, custom post types) available on the site, with their taxonomies and supported features."
+msgstr ""
+
+#: includes/abilities/class-content.php:66
+msgid "Find posts or pages"
+msgstr ""
+
+#: includes/abilities/class-content.php:67
+msgid "Searches posts, pages or any custom post type by text, status, author, parent or term. Returns summaries without content; use get-post for the full content."
+msgstr ""
+
+#: includes/abilities/class-content.php:70
+msgid "Post type, e.g. \"post\", \"page\", or \"any\"."
+msgstr ""
+
+#: includes/abilities/class-content.php:73
+msgid "Statuses to include. Defaults to all except trash."
+msgstr ""
+
+#: includes/abilities/class-content.php:81
+msgid "Parent ID (pages)."
+msgstr ""
+
+#: includes/abilities/class-content.php:82
+msgid "Taxonomy to filter by, e.g. \"category\". Use together with terms."
+msgstr ""
+
+#: includes/abilities/class-content.php:85
+msgid "Term IDs or slugs to filter by."
+msgstr ""
+
+#: includes/abilities/class-content.php:88
+msgid "Sort field."
+msgstr ""
+
+#: includes/abilities/class-content.php:89
+msgid "Sort direction."
+msgstr ""
+
+#: includes/abilities/class-content.php:103
+msgid "Get post or page"
+msgstr ""
+
+#: includes/abilities/class-content.php:104
+msgid "Gets one post, page or custom post type item by ID, including its raw content (block markup), terms and optionally custom fields."
+msgstr ""
+
+#: includes/abilities/class-content.php:107
+#: includes/abilities/class-content.php:153
+#: includes/abilities/class-content.php:181
+#: includes/abilities/class-content.php:193
+#: includes/abilities/class-content.php:205
+#: includes/abilities/class-content.php:216
+msgid "ID of the post or page."
+msgstr ""
+
+#: includes/abilities/class-content.php:108
+msgid "Include the raw content."
+msgstr ""
+
+#: includes/abilities/class-content.php:109
+msgid "Include custom fields."
+msgstr ""
+
+#: includes/abilities/class-content.php:121
+msgid "Create post or page"
+msgstr ""
+
+#: includes/abilities/class-content.php:122
+msgid "Creates a post, page or custom post type item. Defaults to a draft."
+msgstr ""
+
+#: includes/abilities/class-content.php:126
+msgid "Post type, e.g. \"post\" or \"page\"."
+msgstr ""
+
+#: includes/abilities/class-content.php:149
+msgid "Update post or page"
+msgstr ""
+
+#: includes/abilities/class-content.php:150
+msgid "Updates an existing post, page or custom post type item. Only the fields you pass are changed. WordPress keeps a revision of the previous version."
+msgstr ""
+
+#: includes/abilities/class-content.php:178
+msgid "Move post or page to trash"
+msgstr ""
+
+#: includes/abilities/class-content.php:179
+msgid "Moves a post, page or custom post type item to the trash. It can be restored with restore-post."
+msgstr ""
+
+#: includes/abilities/class-content.php:190
+msgid "Restore post or page from trash"
+msgstr ""
+
+#: includes/abilities/class-content.php:191
+msgid "Restores a trashed post, page or custom post type item. It comes back as a draft."
+msgstr ""
+
+#: includes/abilities/class-content.php:202
+msgid "Permanently delete post or page"
+msgstr ""
+
+#: includes/abilities/class-content.php:203
+msgid "Permanently deletes a post, page or custom post type item, skipping the trash. This cannot be undone."
+msgstr ""
+
+#: includes/abilities/class-content.php:214
+msgid "List revisions"
+msgstr ""
+
+#: includes/abilities/class-content.php:215
+msgid "Lists saved revisions of a post or page, newest first."
+msgstr ""
+
+#: includes/abilities/class-content.php:225
+msgid "Restore revision"
+msgstr ""
+
+#: includes/abilities/class-content.php:226
+msgid "Restores a post or page to an earlier revision (use list-revisions to find the revision ID)."
+msgstr ""
+
+#: includes/abilities/class-content.php:228
+msgid "ID of the revision."
+msgstr ""
+
+#. translators: %s: post type name.
+#: includes/abilities/class-content.php:280
+#, php-format
+msgid "Unknown or unsupported post type \"%s\". Use list-post-types to see what's available."
+msgstr ""
+
+#. translators: %d: attachment ID.
+#: includes/abilities/class-content.php:402
+#, php-format
+msgid "Featured image not set: attachment %d is not an image."
+msgstr ""
+
+#. translators: %s: post type name.
+#: includes/abilities/class-content.php:440
+#, php-format
+msgid "Unknown or unsupported post type \"%s\"."
+msgstr ""
+
+#: includes/abilities/class-content.php:504
+msgid "The trash is disabled on this site, so trashing would delete permanently. Use delete-post if that is intended."
+msgstr ""
+
+#: includes/abilities/class-content.php:507
+msgid "This item is already in the trash."
+msgstr ""
+
+#: includes/abilities/class-content.php:510
+msgid "The item could not be moved to the trash."
+msgstr ""
+
+#. translators: %s: post title.
+#: includes/abilities/class-content.php:517
+#, php-format
+msgid "Moved \"%s\" to the trash."
+msgstr ""
+
+#: includes/abilities/class-content.php:535
+msgid "This item is not in the trash."
+msgstr ""
+
+#: includes/abilities/class-content.php:538
+msgid "The item could not be restored."
+msgstr ""
+
+#: includes/abilities/class-content.php:555
+msgid "The item could not be deleted."
+msgstr ""
+
+#. translators: %s: title of the post or media item.
+#: includes/abilities/class-content.php:562
+#: includes/abilities/class-media.php:280
+#, php-format
+msgid "Permanently deleted \"%s\"."
+msgstr ""
+
+#: includes/abilities/class-content.php:604
+msgid "Revision not found."
+msgstr ""
+
+#: includes/abilities/class-content.php:608
+msgid "The revision could not be restored."
+msgstr ""
+
+#: includes/abilities/class-editor.php:32
+msgid "List block types"
+msgstr ""
+
+#: includes/abilities/class-editor.php:33
+msgid "Lists registered blocks (core and plugin blocks) with their attributes, to help write valid block markup."
+msgstr ""
+
+#: includes/abilities/class-editor.php:36
+#: includes/abilities/class-editor.php:49
+msgid "Filter by text in the name or title."
+msgstr ""
+
+#: includes/abilities/class-editor.php:37
+msgid "Only blocks from this namespace, e.g. \"core\" or \"woocommerce\"."
+msgstr ""
+
+#: includes/abilities/class-editor.php:45
+msgid "List block patterns"
+msgstr ""
+
+#: includes/abilities/class-editor.php:46
+msgid "Lists registered block patterns from the theme and plugins. Pass a name to get that pattern's block markup. Synced patterns are wp_block posts (find-posts)."
+msgstr ""
+
+#: includes/abilities/class-editor.php:50
+msgid "Only patterns in this category, e.g. \"header\"."
+msgstr ""
+
+#: includes/abilities/class-editor.php:51
+msgid "Exact pattern name; returns its content."
+msgstr ""
+
+#: includes/abilities/class-editor.php:127
+msgid "Pattern not found."
+msgstr ""
+
+#: includes/abilities/class-extensions.php:26
+msgid "Plugin file as returned by list-plugins, e.g. \"akismet/akismet.php\"."
+msgstr ""
+
+#: includes/abilities/class-extensions.php:33
+msgid "List plugins"
+msgstr ""
+
+#: includes/abilities/class-extensions.php:34
+msgid "Lists installed plugins with version, active state and available updates."
+msgstr ""
+
+#: includes/abilities/class-extensions.php:42
+msgid "Activate plugin"
+msgstr ""
+
+#: includes/abilities/class-extensions.php:43
+msgid "Activates an installed plugin."
+msgstr ""
+
+#: includes/abilities/class-extensions.php:54
+msgid "Deactivate plugin"
+msgstr ""
+
+#: includes/abilities/class-extensions.php:55
+msgid "Deactivates an active plugin. MCP Connect and the MCP Adapter cannot be deactivated this way."
+msgstr ""
+
+#: includes/abilities/class-extensions.php:66
+msgid "List themes"
+msgstr ""
+
+#: includes/abilities/class-extensions.php:67
+msgid "Lists installed themes and shows which one is active."
+msgstr ""
+
+#. translators: %s: plugin file, e.g. akismet/akismet.php.
+#: includes/abilities/class-extensions.php:111
+#, php-format
+msgid "Plugin \"%s\" is not installed. Use list-plugins for the exact file name."
+msgstr ""
+
+#: includes/abilities/class-extensions.php:161
+msgid "This plugin keeps the AI connection working and cannot be deactivated from here."
+msgstr ""
+
+#: includes/abilities/class-media.php:29
+msgid "Alternative text (images)."
+msgstr ""
+
+#: includes/abilities/class-media.php:30
+msgid "Caption."
+msgstr ""
+
+#: includes/abilities/class-media.php:31
+msgid "Description."
+msgstr ""
+
+#: includes/abilities/class-media.php:37
+msgid "Find media"
+msgstr ""
+
+#: includes/abilities/class-media.php:38
+msgid "Searches the media library by text and file type."
+msgstr ""
+
+#: includes/abilities/class-media.php:42
+msgid "File type filter, e.g. \"image\", \"image/png\", \"video\", \"application/pdf\"."
+msgstr ""
+
+#: includes/abilities/class-media.php:43
+msgid "Only media attached to this post ID."
+msgstr ""
+
+#: includes/abilities/class-media.php:55
+msgid "Upload media from URL"
+msgstr ""
+
+#: includes/abilities/class-media.php:56
+msgid "Downloads a file from a public URL into the media library, optionally attached to a post."
+msgstr ""
+
+#: includes/abilities/class-media.php:61
+msgid "Public http(s) URL of the file."
+msgstr ""
+
+#: includes/abilities/class-media.php:62
+msgid "File name to save as, including extension. Defaults to the name in the URL."
+msgstr ""
+
+#: includes/abilities/class-media.php:63
+msgid "Post ID to attach the file to."
+msgstr ""
+
+#: includes/abilities/class-media.php:80
+msgid "Update media details"
+msgstr ""
+
+#: includes/abilities/class-media.php:81
+msgid "Changes the title, alt text, caption or description of a media item."
+msgstr ""
+
+#: includes/abilities/class-media.php:84
+#: includes/abilities/class-media.php:98
+msgid "ID of the media item."
+msgstr ""
+
+#: includes/abilities/class-media.php:95
+msgid "Delete media"
+msgstr ""
+
+#: includes/abilities/class-media.php:96
+msgid "Permanently deletes a media item and its files. This cannot be undone."
+msgstr ""
+
+#: includes/abilities/class-media.php:142
+msgid "No media item found with that ID."
+msgstr ""
+
+#: includes/abilities/class-media.php:212
+msgid "A valid http(s) URL is required."
+msgstr ""
+
+#: includes/abilities/class-media.php:273
+msgid "The media item could not be deleted."
+msgstr ""
+
+#: includes/abilities/class-menus.php:31
+msgid "List menus"
+msgstr ""
+
+#: includes/abilities/class-menus.php:32
+msgid "Lists classic navigation menus with their items and theme locations. Block themes use wp_navigation posts instead (find-posts with post_type \"wp_navigation\")."
+msgstr ""
+
+#: includes/abilities/class-menus.php:34
+msgid "Include each menu's items."
+msgstr ""
+
+#: includes/abilities/class-menus.php:41
+msgid "Add menu item"
+msgstr ""
+
+#: includes/abilities/class-menus.php:42
+msgid "Adds a link to a classic menu: either a post/page/term (object + object_id) or a custom URL."
+msgstr ""
+
+#: includes/abilities/class-menus.php:46
+msgid "ID of the menu."
+msgstr ""
+
+#: includes/abilities/class-menus.php:47
+msgid "Link text. Defaults to the linked item's title."
+msgstr ""
+
+#: includes/abilities/class-menus.php:48
+msgid "Custom URL (for custom links)."
+msgstr ""
+
+#: includes/abilities/class-menus.php:49
+msgid "What to link to: a post type such as \"page\" or \"post\", or a taxonomy such as \"category\"."
+msgstr ""
+
+#: includes/abilities/class-menus.php:50
+msgid "ID of the post or term to link to."
+msgstr ""
+
+#: includes/abilities/class-menus.php:51
+msgid "Parent menu item ID, to create a sub-item."
+msgstr ""
+
+#: includes/abilities/class-menus.php:52
+msgid "Position in the menu (1 = first)."
+msgstr ""
+
+#: includes/abilities/class-menus.php:61
+msgid "Remove menu item"
+msgstr ""
+
+#: includes/abilities/class-menus.php:62
+msgid "Removes an item from a classic menu."
+msgstr ""
+
+#: includes/abilities/class-menus.php:64
+msgid "ID of the menu item."
+msgstr ""
+
+#: includes/abilities/class-menus.php:121
+msgid "Menu not found."
+msgstr ""
+
+#. translators: %s: object type given by the AI.
+#: includes/abilities/class-menus.php:144
+#, php-format
+msgid "\"%s\" is not a post type or taxonomy."
+msgstr ""
+
+#: includes/abilities/class-menus.php:158
+msgid "Pass either object + object_id, or url."
+msgstr ""
+
+#. translators: %s: menu name.
+#: includes/abilities/class-menus.php:170
+#, php-format
+msgid "Added item to menu \"%s\"."
+msgstr ""
+
+#: includes/abilities/class-menus.php:185
+msgid "Menu item not found."
+msgstr ""
+
+#: includes/abilities/class-menus.php:188
+msgid "The menu item could not be removed."
+msgstr ""
+
+#: includes/abilities/class-site.php:31
+msgid "Get site settings"
+msgstr ""
+
+#: includes/abilities/class-site.php:32
+msgid "Gets the site title, tagline, homepage setup, date/time formats, reading and discussion settings, active theme and WordPress version."
+msgstr ""
+
+#: includes/abilities/class-site.php:38
+msgid "Update site settings"
+msgstr ""
+
+#: includes/abilities/class-site.php:39
+msgid "Changes general site settings such as title, tagline, homepage, timezone and posts per page. Site URL, admin email and permalinks are deliberately not changeable."
+msgstr ""
+
+#: includes/abilities/class-site.php:43
+msgid "Site title."
+msgstr ""
+
+#: includes/abilities/class-site.php:44
+msgid "Tagline."
+msgstr ""
+
+#: includes/abilities/class-site.php:45
+msgid "Timezone, e.g. \"Europe/Amsterdam\"."
+msgstr ""
+
+#: includes/abilities/class-site.php:46
+msgid "PHP date format, e.g. \"j F Y\"."
+msgstr ""
+
+#: includes/abilities/class-site.php:47
+msgid "PHP time format, e.g. \"H:i\"."
+msgstr ""
+
+#: includes/abilities/class-site.php:49
+msgid "First day of the week, 0 = Sunday."
+msgstr ""
+
+#: includes/abilities/class-site.php:56
+msgid "Blog posts per page."
+msgstr ""
+
+#: includes/abilities/class-site.php:62
+msgid "Homepage shows latest posts or a static page."
+msgstr ""
+
+#: includes/abilities/class-site.php:63
+msgid "Page ID used as the static homepage."
+msgstr ""
+
+#: includes/abilities/class-site.php:64
+msgid "Page ID used for the blog posts page."
+msgstr ""
+
+#: includes/abilities/class-site.php:65
+msgid "Whether new posts allow comments."
+msgstr ""
+
+#: includes/abilities/class-site.php:66
+msgid "false asks search engines not to index the site."
+msgstr ""
+
+#: includes/abilities/class-site.php:139
+msgid "Unknown timezone. Use a name such as \"Europe/Amsterdam\"."
+msgstr ""
+
+#. translators: %s: setting name, e.g. homepage_id.
+#: includes/abilities/class-site.php:149
+#, php-format
+msgid "%s must be the ID of a page."
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:27
+msgid "Term name."
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:28
+msgid "Term slug."
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:29
+msgid "Term description."
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:30
+msgid "Parent term ID (hierarchical taxonomies such as categories). 0 for none."
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:36
+msgid "List taxonomies"
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:37
+msgid "Lists taxonomies (categories, tags and custom taxonomies) and which post types use them."
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:45
+msgid "Find terms"
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:46
+msgid "Lists or searches the terms of a taxonomy, e.g. all categories."
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:49
+msgid "Taxonomy, e.g. \"category\" or \"post_tag\"."
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:51
+msgid "Only direct children of this term ID."
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:63
+msgid "Create term"
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:64
+msgid "Creates a category, tag or custom taxonomy term."
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:67
+msgid "Taxonomy, e.g. \"category\"."
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:79
+msgid "Update term"
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:80
+msgid "Renames or otherwise changes an existing term."
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:83
+#: includes/abilities/class-taxonomies.php:98
+msgid "ID of the term."
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:95
+msgid "Delete term"
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:96
+msgid "Deletes a term. Posts keep existing but lose the term (posts left without a category move to the default category)."
+msgstr ""
+
+#. translators: %s: taxonomy name.
+#: includes/abilities/class-taxonomies.php:157
+#: includes/abilities/class-taxonomies.php:220
+#, php-format
+msgid "Unknown taxonomy \"%s\"."
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:245
+#: includes/abilities/class-taxonomies.php:263
+msgid "Term not found."
+msgstr ""
+
+#: includes/abilities/class-taxonomies.php:270
+msgid "This term could not be deleted (the default category cannot be removed)."
+msgstr ""
+
+#. translators: 1: taxonomy name, 2: term name.
+#: includes/abilities/class-taxonomies.php:277
+#, php-format
+msgid "Deleted %1$s \"%2$s\"."
+msgstr ""
+
+#: includes/abilities/class-users.php:28
+msgid "Find users"
+msgstr ""
+
+#: includes/abilities/class-users.php:29
+msgid "Lists or searches user accounts, including email addresses and roles."
+msgstr ""
+
+#: includes/abilities/class-users.php:33
+msgid "Text to search for in name, username or email."
+msgstr ""
+
+#: includes/abilities/class-users.php:34
+msgid "Only users with this role, e.g. \"editor\"."
+msgstr ""
+
+#: includes/class-actions.php:121
+#: includes/class-updater.php:539
+#: includes/class-updater.php:616
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-actions.php:176
+msgid "The MCP Adapter is installed and active."
+msgstr ""
+
+#: includes/class-actions.php:177
+msgid "The MCP Adapter is active."
+msgstr ""
+
+#: includes/class-actions.php:178
+msgid "The MCP Adapter could not be installed automatically. Install it from Plugins → Add New (search \"MCP Adapter\"), then come back here."
+msgstr ""
+
+#: includes/class-actions.php:179
+msgid "Permissions saved. You can fine-tune each one in the Abilities tab later."
+msgstr ""
+
+#: includes/class-actions.php:180
+msgid "Login created. Copy the details below into your AI app; the password is shown for 30 minutes."
+msgstr ""
+
+#: includes/class-actions.php:181
+msgid "The login could not be created."
+msgstr ""
+
+#: includes/class-actions.php:182
+msgid "New password created. The previous password for this login no longer works, so update your AI apps with this one."
+msgstr ""
+
+#: includes/class-actions.php:183
+msgid "Login revoked. AI apps using it can no longer connect."
+msgstr ""
+
+#: includes/class-actions.php:184
+msgid "All AI logins revoked. AI apps can no longer connect until you create a new password."
+msgstr ""
+
+#: includes/class-actions.php:185
+msgid "Connection saved."
+msgstr ""
+
+#: includes/class-actions.php:186
+msgid "Connection created. Connect an app to it below."
+msgstr ""
+
+#: includes/class-actions.php:187
+msgid "The connection could not be saved."
+msgstr ""
+
+#: includes/class-actions.php:188
+msgid "Connection deleted."
+msgstr ""
+
+#: includes/class-actions.php:189
+msgid "AI access is paused. Every MCP request is refused until you resume it."
+msgstr ""
+
+#: includes/class-actions.php:190
+msgid "AI access resumed."
+msgstr ""
+
+#: includes/class-actions.php:191
+msgid "Setup reopened."
+msgstr ""
+
+#: includes/class-actions.php:192
+msgid "Activity log cleared."
+msgstr ""
+
+#: includes/class-actions.php:208
+msgid "You are not allowed to install plugins."
+msgstr ""
+
+#: includes/class-actions.php:259
+msgid "WordPress could not write the plugin files (it may need FTP credentials on this server)."
+msgstr ""
+
+#: includes/class-actions.php:314
+msgid "You are not allowed to create users."
+msgstr ""
+
+#: includes/class-actions.php:320
+msgid "Choose Editor, Author or Administrator."
+msgstr ""
+
+#: includes/class-actions.php:323
+msgid "You are not allowed to create administrators."
+msgstr ""
+
+#: includes/class-actions.php:326
+msgid "That username is not valid."
+msgstr ""
+
+#. translators: %s: username.
+#: includes/class-actions.php:337
+#, php-format
+msgid "The username \"%s\" is already taken. Pick another name."
+msgstr ""
+
+#: includes/class-actions.php:352
+msgid "Account used by AI assistants connected through MCP Connect."
+msgstr ""
+
+#: includes/class-actions.php:388
+msgid "That login no longer exists."
+msgstr ""
+
+#: includes/class-activity-log.php:50
+msgid "(none)"
+msgstr ""
+
+#: includes/class-admin-page.php:26
+msgid "Overview"
+msgstr ""
+
+#: includes/class-admin-page.php:27
+#: includes/class-admin-page.php:662
+#: includes/class-admin-page.php:981
+msgid "Abilities"
+msgstr ""
+
+#: includes/class-admin-page.php:28
+msgid "Connections & logins"
+msgstr ""
+
+#: includes/class-admin-page.php:29
+#: includes/class-admin-page.php:190
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin-page.php:30
+#: includes/class-admin-page.php:1165
+msgid "Activity"
+msgstr ""
+
+#: includes/class-admin-page.php:107
+msgid "Copied"
+msgstr ""
+
+#: includes/class-admin-page.php:108
+msgid "Testing…"
+msgstr ""
+
+#: includes/class-admin-page.php:109
+msgid "The test could not run. Reload the page and try again."
+msgstr ""
+
+#: includes/class-admin-page.php:130
+msgid "<strong>MCP Connect</strong> is installed. Connect Claude or another AI app to this site in a few steps."
+msgstr ""
+
+#: includes/class-admin-page.php:132
+msgid "Continue setup"
+msgstr ""
+
+#: includes/class-admin-page.php:151
+msgid "<strong>MCP Connect:</strong> the MCP Adapter plugin is not active, so Claude and other AI apps can't connect to this site right now."
+msgstr ""
+
+#: includes/class-admin-page.php:152
+msgid "<strong>MCP Connect:</strong> the MCP Adapter plugin is not installed, so Claude and other AI apps can't connect to this site right now."
+msgstr ""
+
+#: includes/class-admin-page.php:158
+#: includes/class-admin-page.php:352
+#: includes/class-onboarding.php:126
+msgid "Activate MCP Adapter"
+msgstr ""
+
+#: includes/class-admin-page.php:158
+#: includes/class-admin-page.php:352
+#: includes/class-onboarding.php:126
+msgid "Install & activate MCP Adapter"
+msgstr ""
+
+#: includes/class-admin-page.php:178
+msgid "<strong>MCP Connect:</strong> AI access to this site is paused."
+msgstr ""
+
+#: includes/class-admin-page.php:180
+#: includes/class-admin-page.php:408
+#: includes/class-admin-page.php:430
+msgid "Manage"
+msgstr ""
+
+#: includes/class-admin-page.php:190
+msgid "Set up"
+msgstr ""
+
+#: includes/class-admin-page.php:237
+msgid "Read"
+msgstr ""
+
+#: includes/class-admin-page.php:238
+msgid "Write"
+msgstr ""
+
+#: includes/class-admin-page.php:239
+msgid "Delete"
+msgstr ""
+
+#: includes/class-admin-page.php:240
+msgid "Tool"
+msgstr ""
+
+#: includes/class-admin-page.php:241
+msgid "Resource"
+msgstr ""
+
+#: includes/class-admin-page.php:242
+msgid "Prompt"
+msgstr ""
+
+#: includes/class-admin-page.php:243
+msgid "Off"
+msgstr ""
+
+#: includes/class-admin-page.php:278
+msgid "This site runs a WordPress version without the Abilities API. Update to WordPress 6.9 or later."
+msgstr ""
+
+#: includes/class-admin-page.php:320
+msgid "Offline"
+msgstr ""
+
+#: includes/class-admin-page.php:322
+msgid "The MCP Adapter plugin is not active, so AI apps can't connect."
+msgstr ""
+
+#: includes/class-admin-page.php:323
+msgid "The MCP Adapter plugin is not installed, so AI apps can't connect."
+msgstr ""
+
+#: includes/class-admin-page.php:326
+msgid "Paused"
+msgstr ""
+
+#: includes/class-admin-page.php:326
+msgid "Every MCP request is refused until you resume AI access."
+msgstr ""
+
+#: includes/class-admin-page.php:328
+msgid "Connected"
+msgstr ""
+
+#: includes/class-admin-page.php:330
+msgid "Not connected yet"
+msgstr ""
+
+#: includes/class-admin-page.php:356
+msgid "Run setup"
+msgstr ""
+
+#: includes/class-admin-page.php:365
+msgid "Connect another app"
+msgstr ""
+
+#: includes/class-admin-page.php:372
+msgid "Resume AI access"
+msgstr ""
+
+#: includes/class-admin-page.php:375
+msgid "Pause AI access? Every MCP request will be refused until you resume it. Logins and settings stay as they are."
+msgstr ""
+
+#: includes/class-admin-page.php:376
+msgid "Pause AI access"
+msgstr ""
+
+#: includes/class-admin-page.php:381
+msgid "Revoke every AI login? All connected AI apps stop working until you create new passwords."
+msgstr ""
+
+#: includes/class-admin-page.php:382
+msgid "Revoke all access"
+msgstr ""
+
+#: includes/class-admin-page.php:389
+#: includes/class-onboarding.php:46
+msgid "MCP Adapter"
+msgstr ""
+
+#: includes/class-admin-page.php:391
+msgid "Active"
+msgstr ""
+
+#: includes/class-admin-page.php:393
+msgid "Installed, not active"
+msgstr ""
+
+#: includes/class-admin-page.php:393
+msgid "Not installed"
+msgstr ""
+
+#: includes/class-admin-page.php:397
+#: includes/class-admin-page.php:435
+#: includes/class-admin-page.php:622
+msgid "Connections"
+msgstr ""
+
+#. translators: 1: number of switched-on connections, 2: total number of connections.
+#: includes/class-admin-page.php:402
+#, php-format
+msgid "%1$d active of %2$d"
+msgstr ""
+
+#: includes/class-admin-page.php:411
+#: includes/class-admin-page.php:638
+msgid "AI logins"
+msgstr ""
+
+#: includes/class-admin-page.php:415
+#: includes/class-admin-page.php:1007
+msgid "None"
+msgstr ""
+
+#: includes/class-admin-page.php:419
+msgid "Abilities switched on"
+msgstr ""
+
+#. translators: 1: number of switched-on abilities, 2: total number of abilities.
+#: includes/class-admin-page.php:424
+#, php-format
+msgid "%1$d of %2$d"
+msgstr ""
+
+#: includes/class-admin-page.php:453
+msgid "Switched-off abilities are not registered at all, so no connection can offer them. Everything also runs as the connected WordPress user, so that user's role limits it too."
+msgstr ""
+
+#: includes/class-admin-page.php:456
+msgid "Quick presets:"
+msgstr ""
+
+#: includes/class-admin-page.php:457
+#: includes/class-admin-page.php:1004
+#: includes/class-onboarding.php:144
+#: includes/class-onboarding.php:169
+msgid "Read only"
+msgstr ""
+
+#: includes/class-admin-page.php:458
+msgid "Read + write, no deleting"
+msgstr ""
+
+#: includes/class-admin-page.php:459
+#: includes/class-onboarding.php:146
+#: includes/class-onboarding.php:185
+msgid "Everything"
+msgstr ""
+
+#: includes/class-admin-page.php:460
+msgid "Nothing"
+msgstr ""
+
+#: includes/class-admin-page.php:461
+msgid "Presets only tick boxes. Click Save to apply."
+msgstr ""
+
+#: includes/class-admin-page.php:479
+msgid "All in this section"
+msgstr ""
+
+#: includes/class-admin-page.php:513
+msgid "How abilities appear to the AI"
+msgstr ""
+
+#: includes/class-admin-page.php:516
+msgid "MCP Connect abilities"
+msgstr ""
+
+#: includes/class-admin-page.php:518
+msgid "List them as named tools on the default connection"
+msgstr ""
+
+#: includes/class-admin-page.php:522
+msgid "Other plugins' abilities"
+msgstr ""
+
+#: includes/class-admin-page.php:524
+msgid "List exposed tools from WordPress core and other plugins as named tools on the default connection"
+msgstr ""
+
+#: includes/class-admin-page.php:525
+msgid "Recommended for both. The AI sees each ability by name, which it uses much more reliably, and you can set approval per tool in Claude. When off, abilities are only reachable through the adapter's generic discover/execute tools. Extra connections always list their abilities by name."
+msgstr ""
+
+#: includes/class-admin-page.php:531
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-admin-page.php:552
+msgid "Abilities from WordPress core and other plugins"
+msgstr ""
+
+#: includes/class-admin-page.php:553
+msgid "Other plugins (and WordPress itself) register their own abilities. <strong>Tools</strong> are actions, <strong>resources</strong> are read-only data the AI can open, and <strong>prompts</strong> are ready-made instructions it can use. Decide whether each is available over MCP; \"Plugin's choice\" keeps what the plugin decided."
+msgstr ""
+
+#: includes/class-admin-page.php:555
+msgid "No other abilities are registered on this site."
+msgstr ""
+
+#: includes/class-admin-page.php:560
+#: includes/class-admin-page.php:1187
+msgid "Ability"
+msgstr ""
+
+#: includes/class-admin-page.php:561
+msgid "Type"
+msgstr ""
+
+#: includes/class-admin-page.php:562
+msgid "Description"
+msgstr ""
+
+#: includes/class-admin-page.php:563
+#: includes/class-admin-page.php:589
+msgid "Plugin's choice"
+msgstr ""
+
+#: includes/class-admin-page.php:564
+msgid "Available over MCP"
+msgstr ""
+
+#: includes/class-admin-page.php:583
+msgid "Exposed"
+msgstr ""
+
+#: includes/class-admin-page.php:583
+msgid "Hidden"
+msgstr ""
+
+#: includes/class-admin-page.php:590
+msgid "Expose"
+msgstr ""
+
+#: includes/class-admin-page.php:591
+msgid "Hide"
+msgstr ""
+
+#: includes/class-admin-page.php:629
+#: includes/class-admin-page.php:916
+msgid "Add connection"
+msgstr ""
+
+#: includes/class-admin-page.php:634
+msgid "Each connection is its own MCP address with its own abilities and rules for who may use it. For example, a read-only address for one app and a full one for another."
+msgstr ""
+
+#: includes/class-admin-page.php:640
+msgid "WordPress users with an MCP Connect password. Each login's role limits what any connection can do through it."
+msgstr ""
+
+#: includes/class-admin-page.php:644
+msgid "Add login"
+msgstr ""
+
+#: includes/class-admin-page.php:660
+#: includes/class-admin-page.php:852
+msgid "Connection"
+msgstr ""
+
+#: includes/class-admin-page.php:661
+#: includes/class-admin-page.php:940
+msgid "Address"
+msgstr ""
+
+#: includes/class-admin-page.php:663
+#: includes/class-admin-page.php:960
+msgid "Who may connect"
+msgstr ""
+
+#: includes/class-admin-page.php:664
+msgid "Last activity"
+msgstr ""
+
+#: includes/class-admin-page.php:666
+#: includes/class-admin-page.php:748
+msgid "Actions"
+msgstr ""
+
+#. translators: %d: number of abilities.
+#: includes/class-admin-page.php:688
+#, php-format
+msgid "All available (%d)"
+msgstr ""
+
+#. translators: %d: number of abilities.
+#: includes/class-admin-page.php:690
+#, php-format
+msgid "Selected (%d)"
+msgstr ""
+
+#: includes/class-admin-page.php:699
+msgid "Never"
+msgstr ""
+
+#: includes/class-admin-page.php:711
+#: includes/class-admin-page.php:780
+#: includes/class-admin-page.php:847
+msgid "Connect an app"
+msgstr ""
+
+#: includes/class-admin-page.php:719
+msgid "Edit"
+msgstr ""
+
+#: includes/class-admin-page.php:738
+msgid "No AI logins yet."
+msgstr ""
+
+#: includes/class-admin-page.php:745
+#: includes/class-admin-page.php:868
+msgid "Login"
+msgstr ""
+
+#: includes/class-admin-page.php:746
+#: includes/class-onboarding.php:275
+msgid "Role"
+msgstr ""
+
+#: includes/class-admin-page.php:747
+msgid "Password last used"
+msgstr ""
+
+#: includes/class-admin-page.php:758
+msgid "(from setup)"
+msgstr ""
+
+#. translators: %s: time span, e.g. "5 mins".
+#: includes/class-admin-page.php:766
+#: includes/class-connection.php:284
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: includes/class-admin-page.php:769
+msgid "Not yet"
+msgstr ""
+
+#. translators: %s: username.
+#: includes/class-admin-page.php:792
+#, php-format
+msgid "Create a new password for %s? AI apps using the current one will stop working until you update them."
+msgstr ""
+
+#: includes/class-admin-page.php:797
+msgid "New password"
+msgstr ""
+
+#. translators: %s: username.
+#: includes/class-admin-page.php:809
+#, php-format
+msgid "Revoke %s? AI apps using this login stop working immediately. The WordPress user itself is kept."
+msgstr ""
+
+#: includes/class-admin-page.php:814
+msgid "Revoke"
+msgstr ""
+
+#: includes/class-admin-page.php:846
+#: includes/class-admin-page.php:911
+msgid "All connections"
+msgstr ""
+
+#. translators: %s: connection name.
+#: includes/class-admin-page.php:861
+#, php-format
+msgid "%s (off)"
+msgstr ""
+
+#: includes/class-admin-page.php:875
+msgid "Show"
+msgstr ""
+
+#: includes/class-admin-page.php:880
+msgid "Create a login"
+msgstr ""
+
+#: includes/class-admin-page.php:894
+#: includes/class-connections.php:117
+msgid "Connection not found."
+msgstr ""
+
+#. translators: %s: connection name.
+#: includes/class-admin-page.php:918
+#, php-format
+msgid "Edit connection: %s"
+msgstr ""
+
+#: includes/class-admin-page.php:936
+msgid "Name"
+msgstr ""
+
+#: includes/class-admin-page.php:937
+msgid "e.g. Claude – read only"
+msgstr ""
+
+#: includes/class-admin-page.php:943
+msgid "read-only"
+msgstr ""
+
+#: includes/class-admin-page.php:944
+msgid "Lowercase letters, numbers and dashes. Can't be changed later."
+msgstr ""
+
+#: includes/class-admin-page.php:951
+msgid "Status"
+msgstr ""
+
+#: includes/class-admin-page.php:953
+msgid "Switched on"
+msgstr ""
+
+#: includes/class-admin-page.php:955
+msgid "Switching the default connection off removes the MCP Adapter's default address entirely. Only your extra connections stay reachable."
+msgstr ""
+
+#: includes/class-admin-page.php:963
+msgid "<strong>MCP Connect logins only</strong> (recommended). Only the passwords created here work."
+msgstr ""
+
+#: includes/class-admin-page.php:964
+msgid "These users"
+msgstr ""
+
+#: includes/class-admin-page.php:970
+msgid "Users with these roles"
+msgstr ""
+
+#: includes/class-admin-page.php:976
+msgid "<strong>Any logged-in user</strong> with an Application Password (the MCP Adapter's own behaviour)"
+msgstr ""
+
+#. translators: 1: link to the Abilities tab, 2: number of abilities.
+#: includes/class-admin-page.php:989
+#, php-format
+msgid "The default connection offers every available ability: the ones switched on in the <a href=\"%1$s\">Abilities tab</a> plus exposed abilities from other plugins (%2$d right now). Add a connection to offer a smaller set."
+msgstr ""
+
+#: includes/class-admin-page.php:999
+msgid "All available abilities (follows the Abilities tab)"
+msgstr ""
+
+#: includes/class-admin-page.php:1000
+msgid "Only the ones ticked below"
+msgstr ""
+
+#: includes/class-admin-page.php:1003
+msgid "Tick:"
+msgstr ""
+
+#: includes/class-admin-page.php:1005
+msgid "Read + write"
+msgstr ""
+
+#: includes/class-admin-page.php:1006
+msgid "All"
+msgstr ""
+
+#: includes/class-admin-page.php:1019
+msgid "Only abilities switched on in the Abilities tab (and exposed abilities from other plugins) can be chosen. Extra connections don't include the adapter's generic discover/execute tools, so the AI can only use what's ticked here."
+msgstr ""
+
+#: includes/class-admin-page.php:1024
+msgid "Instructions for the AI"
+msgstr ""
+
+#: includes/class-admin-page.php:1027
+msgid "Sent to the AI app when it connects, as guidance for working with this site: house style, what to avoid, which categories to use, and so on."
+msgstr ""
+
+#: includes/class-admin-page.php:1029
+msgid "Reset to the default text"
+msgstr ""
+
+#: includes/class-admin-page.php:1035
+msgid "Create connection"
+msgstr ""
+
+#: includes/class-admin-page.php:1035
+msgid "Save connection"
+msgstr ""
+
+#: includes/class-admin-page.php:1048
+msgid "Delete this connection? AI apps using its address stop working."
+msgstr ""
+
+#: includes/class-admin-page.php:1051
+msgid "Delete connection"
+msgstr ""
+
+#: includes/class-admin-page.php:1070
+msgid "Content"
+msgstr ""
+
+#: includes/class-admin-page.php:1073
+msgid "Protected custom fields"
+msgstr ""
+
+#: includes/class-admin-page.php:1075
+msgid "Allow reading and writing custom fields that start with an underscore"
+msgstr ""
+
+#: includes/class-admin-page.php:1076
+msgid "Page builders and SEO plugins store their data in these fields (for example <code>_elementor_data</code> or <code>_yoast_wpseo_title</code>). Writing them wrongly can break a page layout, so leave this off unless you need it."
+msgstr ""
+
+#: includes/class-admin-page.php:1081
+msgid "Logging"
+msgstr ""
+
+#: includes/class-admin-page.php:1084
+msgid "Activity log"
+msgstr ""
+
+#: includes/class-admin-page.php:1085
+msgid "Record every change made through abilities (shown in the Activity tab)"
+msgstr ""
+
+#: includes/class-admin-page.php:1088
+msgid "Error log"
+msgstr ""
+
+#: includes/class-admin-page.php:1090
+msgid "Write MCP errors (failed tool calls, refused logins) to the PHP error log"
+msgstr ""
+
+#: includes/class-admin-page.php:1091
+msgid "The MCP Adapter does this by default. Useful while troubleshooting; turn it off if it clutters your log."
+msgstr ""
+
+#: includes/class-admin-page.php:1095
+msgid "Request log"
+msgstr ""
+
+#: includes/class-admin-page.php:1097
+msgid "Write every MCP request, with timings, to the PHP error log"
+msgstr ""
+
+#: includes/class-admin-page.php:1098
+msgid "Very detailed. Only switch on to diagnose a problem."
+msgstr ""
+
+#: includes/class-admin-page.php:1103
+msgid "Sessions"
+msgstr ""
+
+#: includes/class-admin-page.php:1106
+msgid "Sessions per user"
+msgstr ""
+
+#: includes/class-admin-page.php:1109
+msgid "How many open MCP sessions one login may have at once (each chat or app window opens one). Default 32."
+msgstr ""
+
+#: includes/class-admin-page.php:1113
+msgid "Session timeout"
+msgstr ""
+
+#: includes/class-admin-page.php:1115
+msgid "hours"
+msgstr ""
+
+#: includes/class-admin-page.php:1116
+msgid "Idle sessions expire after this long; the AI app then starts a new one automatically. Default 24."
+msgstr ""
+
+#: includes/class-admin-page.php:1121
+msgid "Developer options"
+msgstr ""
+
+#: includes/class-admin-page.php:1124
+msgid "WP-CLI connection"
+msgstr ""
+
+#: includes/class-admin-page.php:1126
+msgid "Allow AI apps to connect through <code>wp mcp-adapter serve</code> (local or over SSH)"
+msgstr ""
+
+#: includes/class-admin-page.php:1130
+msgid "Tool name prefix"
+msgstr ""
+
+#. translators: %s: example tool name.
+#: includes/class-admin-page.php:1138
+#, php-format
+msgid "Put in front of MCP Connect's tool names, e.g. %s. Leave empty for short names like <code>create-post</code>. Changing it renames the tools, so AI apps forget per-tool approval choices."
+msgstr ""
+
+#: includes/class-admin-page.php:1149
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-admin-page.php:1167
+msgid "No changes recorded yet. Read-only lookups are not logged."
+msgstr ""
+
+#. translators: 1: number of entries shown, 2: number of stored entries.
+#: includes/class-admin-page.php:1175
+#, php-format
+msgid "Changes made through abilities (read-only lookups are not logged). Showing the latest %1$d of %2$d stored entries."
+msgstr ""
+
+#: includes/class-admin-page.php:1185
+msgid "When"
+msgstr ""
+
+#: includes/class-admin-page.php:1186
+msgid "User"
+msgstr ""
+
+#: includes/class-admin-page.php:1188
+msgid "Item"
+msgstr ""
+
+#: includes/class-admin-page.php:1189
+msgid "Input"
+msgstr ""
+
+#: includes/class-admin-page.php:1214
+msgid "Clear the activity log?"
+msgstr ""
+
+#: includes/class-admin-page.php:1215
+msgid "Clear log"
+msgstr ""
+
+#: includes/class-connection.php:251
+msgid "Waiting for your AI app to connect…"
+msgstr ""
+
+#: includes/class-connection.php:254
+msgid "An MCP client"
+msgstr ""
+
+#. translators: 1: AI app name, e.g. Claude, 2: connection name, 3: username, 4: time span, e.g. "5 mins".
+#: includes/class-connection.php:264
+#, php-format
+msgid "%1$s connected to \"%2$s\" as %3$s. Last activity %4$s ago."
+msgstr ""
+
+#. translators: 1: AI app name, e.g. Claude, 2: username, 3: time span, e.g. "5 mins".
+#: includes/class-connection.php:273
+#, php-format
+msgid "%1$s connected as %2$s. Last activity %3$s ago."
+msgstr ""
+
+#: includes/class-connection.php:298
+msgid "Claude Desktop (via mcp-wordpress-remote)"
+msgstr ""
+
+#: includes/class-connection.php:332
+msgid "Unknown connection."
+msgstr ""
+
+#: includes/class-connection.php:340
+msgid "The test needs a password created in the last 30 minutes. Create a new password for this login and try again."
+msgstr ""
+
+#. translators: %s: technical error message.
+#: includes/class-connection.php:395
+#, php-format
+msgid "Your server could not call its own MCP endpoint (%s). Some hosts block requests from a site to itself, so this does not necessarily mean your AI app can't connect. Try connecting and watch the status line."
+msgstr ""
+
+#: includes/class-connection.php:408
+msgid "AI access is paused. Resume it on the Overview tab first."
+msgstr ""
+
+#. translators: %s: username.
+#: includes/class-connection.php:417
+#, php-format
+msgid "The login works, but this connection's access rules don't allow %s. Change \"Who may connect\" for this connection."
+msgstr ""
+
+#. translators: %s: a line of web server configuration.
+#: includes/class-connection.php:427
+#, php-format
+msgid "The login was rejected. Your web server seems to drop the Authorization header before WordPress sees it (common on Apache with PHP-CGI/FastCGI). Add this line to the top of your .htaccess file and test again: %s"
+msgstr ""
+
+#: includes/class-connection.php:431
+msgid "The login was rejected. A security plugin or firewall may be blocking Application Passwords or REST API access."
+msgstr ""
+
+#: includes/class-connection.php:441
+msgid "The MCP endpoint was not found. Make sure the MCP Adapter is active and the connection is switched on, then visit Settings → Permalinks and click Save to refresh the URL rules."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-connection.php:450
+#, php-format
+msgid "The endpoint answered with HTTP %d instead of a valid MCP response. A caching, security or firewall layer may be interfering."
+msgstr ""
+
+#. translators: 1: username, 2: number of tools.
+#: includes/class-connection.php:487
+#, php-format
+msgid "It works. Logged in as %1$s and found %2$d tool your AI app will see."
+msgid_plural "It works. Logged in as %1$s and found %2$d tools your AI app will see."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: username.
+#: includes/class-connection.php:495
+#, php-format
+msgid "It works. Logged in as %s."
+msgstr ""
+
+#: includes/class-connection.php:545
+msgid "This site runs on a local or private address. Claude's web and mobile apps connect from Anthropic's servers, so they can't reach it. Use the Claude Desktop, Claude Code or WP-CLI option instead."
+msgstr ""
+
+#: includes/class-connection.php:548
+msgid "This site does not use HTTPS. Claude's apps need an https:// address, and your login would otherwise travel unencrypted."
+msgstr ""
+
+#: includes/class-connections.php:65
+#: includes/class-connections.php:122
+msgid "Default"
+msgstr ""
+
+#: includes/class-connections.php:104
+msgid "Choose a different address name (letters, numbers and dashes)."
+msgstr ""
+
+#. translators: %s: connection address name.
+#: includes/class-connections.php:111
+#, php-format
+msgid "There is already a connection with the address \"%s\"."
+msgstr ""
+
+#. translators: 1: site name, 2: site URL.
+#: includes/class-connections.php:290
+#, php-format
+msgid "You are connected to the WordPress site \"%1$s\" (%2$s)."
+msgstr ""
+
+#: includes/class-connections.php:294
+msgid "Look things up before changing them: find posts, pages or terms first, then work with their IDs."
+msgstr ""
+
+#: includes/class-connections.php:295
+msgid "Write post and page content as WordPress block markup. list-block-types and list-block-patterns show what this site supports."
+msgstr ""
+
+#: includes/class-connections.php:296
+msgid "New posts and pages are drafts unless the user asks you to publish."
+msgstr ""
+
+#: includes/class-connections.php:297
+msgid "Confirm with the user before trashing or deleting anything."
+msgstr ""
+
+#: includes/class-connections.php:434
+msgid "AI access to this site is paused by an administrator."
+msgstr ""
+
+#: includes/class-connections.php:442
+msgid "This user is not allowed to use this MCP connection. An administrator can change who may connect in Tools → MCP Connect → Connections."
+msgstr ""
+
+#: includes/class-connections.php:457
+msgid "Any logged-in user"
+msgstr ""
+
+#. translators: %s: comma-separated usernames.
+#: includes/class-connections.php:468
+#, php-format
+msgid "Users: %s"
+msgstr ""
+
+#: includes/class-connections.php:469
+msgid "Nobody (no users chosen)"
+msgstr ""
+
+#. translators: %s: comma-separated role names.
+#: includes/class-connections.php:480
+#, php-format
+msgid "Roles: %s"
+msgstr ""
+
+#: includes/class-connections.php:481
+msgid "Nobody (no roles chosen)"
+msgstr ""
+
+#: includes/class-connections.php:483
+msgid "MCP Connect logins only"
+msgstr ""
+
+#: includes/class-helpers.php:77
+msgid "No post, page or item found with that ID."
+msgstr ""
+
+#. translators: %s: comma-separated list of custom field names.
+#: includes/class-helpers.php:225
+#, php-format
+msgid "These custom fields were not saved because they are protected or not editable: %s. Protected (underscore) fields can be allowed in Tools → MCP Connect → Settings."
+msgstr ""
+
+#. translators: %s: taxonomy name.
+#: includes/class-helpers.php:250
+#, php-format
+msgid "The taxonomy \"%s\" does not exist for this post type."
+msgstr ""
+
+#. translators: %s: taxonomy name.
+#: includes/class-helpers.php:260
+#, php-format
+msgid "You are not allowed to assign %s terms."
+msgstr ""
+
+#. translators: 1: taxonomy name, 2: term ID.
+#: includes/class-helpers.php:282
+#, php-format
+msgid "There is no %1$s term with ID %2$d."
+msgstr ""
+
+#. translators: 1: taxonomy name, 2: term name.
+#: includes/class-helpers.php:288
+#, php-format
+msgid "The %1$s term \"%2$s\" does not exist and you are not allowed to create new ones."
+msgstr ""
+
+#. translators: Placeholder shown instead of a username in copy-ready settings. Keep it short, uppercase, without spaces.
+#: includes/class-instructions.php:30
+msgid "USERNAME"
+msgstr ""
+
+#. translators: Placeholder shown instead of the application password in copy-ready settings. Keep it uppercase, without spaces.
+#: includes/class-instructions.php:32
+msgid "APPLICATION-PASSWORD"
+msgstr ""
+
+#: includes/class-instructions.php:86
+msgid "<strong>This connection is switched off.</strong> Switch it on in the Connections tab before connecting."
+msgstr ""
+
+#. translators: 1: username, 2: who may connect, e.g. "MCP Connect logins only".
+#: includes/class-instructions.php:94
+#, php-format
+msgid "<strong>%1$s is not allowed to use this connection</strong> (%2$s). Change \"Who may connect\" or pick another login."
+msgstr ""
+
+#: includes/class-instructions.php:105
+msgid "Create a login first, then come back here for ready-to-paste details."
+msgstr ""
+
+#. translators: %s: username.
+#: includes/class-instructions.php:113
+#, php-format
+msgid "<strong>The password for %s is no longer shown</strong> (only for 30 minutes after it's created). To connect another app, create a new password. Apps using the old password will need the new one too."
+msgstr ""
+
+#. translators: %s: username.
+#: includes/class-instructions.php:133
+#, php-format
+msgid "Create a new password for %s"
+msgstr ""
+
+#. translators: %s: username.
+#: includes/class-instructions.php:145
+#, php-format
+msgid "Treat these details like a password. Anyone who has them can act as <strong>%s</strong> within the abilities this connection allows."
+msgstr ""
+
+#: includes/class-instructions.php:157
+msgid "Claude (web, desktop & mobile)"
+msgstr ""
+
+#: includes/class-instructions.php:158
+msgid "Claude Desktop (local config)"
+msgstr ""
+
+#: includes/class-instructions.php:159
+msgid "Claude Code"
+msgstr ""
+
+#: includes/class-instructions.php:160
+msgid "WP-CLI (local or SSH)"
+msgstr ""
+
+#: includes/class-instructions.php:161
+msgid "Other MCP apps"
+msgstr ""
+
+#: includes/class-instructions.php:169
+msgid "In Claude, open <strong>Settings → Connectors</strong> and choose <strong>Add custom connector</strong>."
+msgstr ""
+
+#: includes/class-instructions.php:170
+msgid "Name:"
+msgstr ""
+
+#: includes/class-instructions.php:171
+msgid "Remote MCP server URL:"
+msgstr ""
+
+#: includes/class-instructions.php:172
+msgid "Under the authentication settings, add a <strong>request header</strong> (do not use OAuth):"
+msgstr ""
+
+#: includes/class-instructions.php:173
+msgid "Header name"
+msgstr ""
+
+#: includes/class-instructions.php:173
+msgid "value"
+msgstr ""
+
+#: includes/class-instructions.php:174
+msgid "Click <strong>Add</strong>, then turn the connector on in a chat from the tools menu. It works on claude.ai, the desktop app and the mobile apps."
+msgstr ""
+
+#: includes/class-instructions.php:176
+msgid "On Team and Enterprise plans an organisation owner adds custom connectors first."
+msgstr ""
+
+#. translators: %s: link to nodejs.org.
+#: includes/class-instructions.php:185
+#, php-format
+msgid "Runs a small connector on your own computer, so it also works for local sites and sites that aren't on the public internet. Needs %s installed."
+msgstr ""
+
+#: includes/class-instructions.php:193
+msgid "In Claude Desktop, open <strong>Settings → Developer → Edit Config</strong>."
+msgstr ""
+
+#: includes/class-instructions.php:194
+msgid "Paste this into <code>claude_desktop_config.json</code> (if the file already has an <code>mcpServers</code> section, add just the inner entry):"
+msgstr ""
+
+#: includes/class-instructions.php:197
+msgid "Save and restart Claude Desktop."
+msgstr ""
+
+#: includes/class-instructions.php:202
+msgid "Run this in your terminal:"
+msgstr ""
+
+#: includes/class-instructions.php:204
+msgid "Add <code>--scope user</code> to make it available in all your projects."
+msgstr ""
+
+#: includes/class-instructions.php:209
+msgid "The WP-CLI connection is switched off in the Settings tab."
+msgstr ""
+
+#: includes/class-instructions.php:211
+msgid "For developers: the AI app starts WordPress itself through WP-CLI, with no web request, password or HTTPS involved. Use it when Claude Desktop or Claude Code runs on the same machine as the site (local development), or over SSH."
+msgstr ""
+
+#. translators: %s: link to wp-cli.org.
+#: includes/class-instructions.php:217
+#, php-format
+msgid "<strong>Same machine</strong> (needs %s):"
+msgstr ""
+
+#: includes/class-instructions.php:225
+msgid "<strong>Over SSH</strong> (replace <code>USER@YOUR-SERVER</code>; needs key-based SSH login):"
+msgstr ""
+
+#: includes/class-instructions.php:227
+msgid "Anyone who can run WP-CLI already controls the site, so this route skips the password and the \"Who may connect\" rules. The abilities this connection allows and the user's role still apply."
+msgstr ""
+
+#: includes/class-instructions.php:231
+msgid "Any app that supports remote MCP servers over HTTP with a custom header (Streamable HTTP transport):"
+msgstr ""
+
+#: includes/class-instructions.php:233
+msgid "Server URL"
+msgstr ""
+
+#: includes/class-instructions.php:234
+msgid "Header"
+msgstr ""
+
+#: includes/class-instructions.php:235
+#: includes/class-onboarding.php:274
+msgid "Username"
+msgstr ""
+
+#: includes/class-instructions.php:236
+msgid "Application password"
+msgstr ""
+
+#: includes/class-instructions.php:242
+msgid "Test the connection from this server"
+msgstr ""
+
+#: includes/class-instructions.php:243
+msgid "Checks that the endpoint answers and the login works, the way your AI app will call it."
+msgstr ""
+
+#: includes/class-instructions.php:286
+#: includes/class-instructions.php:301
+msgid "Copy"
+msgstr ""
+
+#: includes/class-logins.php:97
+msgid "Application Passwords are disabled for this user (a security plugin may be blocking them)."
+msgstr ""
+
+#: includes/class-logins.php:98
+msgid "Application Passwords are not available on this site. WordPress only allows them over HTTPS, and a security plugin may also turn them off."
+msgstr ""
+
+#: includes/class-logins.php:198
+msgid "No role"
+msgstr ""
+
+#: includes/class-onboarding.php:47
+msgid "Choose what your AI may do"
+msgstr ""
+
+#: includes/class-onboarding.php:48
+msgid "Create a login for your AI"
+msgstr ""
+
+#: includes/class-onboarding.php:49
+msgid "Connect your AI app"
+msgstr ""
+
+#. translators: %s: site name.
+#: includes/class-onboarding.php:58
+#, php-format
+msgid "Connect Claude (or another AI app that speaks MCP) to <strong>%s</strong> in a few steps. You stay in control: every action can be switched on or off later."
+msgstr ""
+
+#: includes/class-onboarding.php:81
+msgid "(done)"
+msgstr ""
+
+#: includes/class-onboarding.php:95
+msgid "Go to the MCP Connect overview"
+msgstr ""
+
+#: includes/class-onboarding.php:98
+msgid "Skip setup and go to the overview"
+msgstr ""
+
+#: includes/class-onboarding.php:114
+msgid "Active. It provides the connection point (MCP endpoint) your AI app talks to."
+msgstr ""
+
+#: includes/class-onboarding.php:122
+msgid "The MCP Adapter is the official WordPress plugin that lets AI apps talk to your site using the Model Context Protocol (MCP). MCP Connect needs it and decides what AI apps are allowed to do."
+msgstr ""
+
+#: includes/class-onboarding.php:130
+msgid "Ask a site administrator to install and activate the <strong>MCP Adapter</strong> plugin."
+msgstr ""
+
+#: includes/class-onboarding.php:145
+msgid "Read and write, no deleting"
+msgstr ""
+
+#: includes/class-onboarding.php:149
+msgid "Custom"
+msgstr ""
+
+#: includes/class-onboarding.php:149
+msgid "Custom selection"
+msgstr ""
+
+#: includes/class-onboarding.php:154
+msgid "Fine-tune individual abilities"
+msgstr ""
+
+#. translators: %d: number of abilities.
+#: includes/class-onboarding.php:163
+#, php-format
+msgid "%d ability."
+msgid_plural "%d abilities."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-onboarding.php:169
+msgid "Recommended to start"
+msgstr ""
+
+#: includes/class-onboarding.php:171
+msgid "Your AI can look things up (posts, pages, media, comments, settings) but can't change anything."
+msgstr ""
+
+#: includes/class-onboarding.php:177
+msgid "Read and write"
+msgstr ""
+
+#: includes/class-onboarding.php:179
+msgid "Also create and edit posts, pages, media, terms, comments and menus. Nothing can be deleted."
+msgstr ""
+
+#: includes/class-onboarding.php:187
+msgid "Includes trashing and deleting content and deactivating plugins."
+msgstr ""
+
+#: includes/class-onboarding.php:192
+msgid "Whatever you pick, the AI can never do more than the WordPress user from the next step is allowed to. You can switch individual abilities on or off later."
+msgstr ""
+
+#: includes/class-onboarding.php:193
+msgid "Save and continue"
+msgstr ""
+
+#. translators: 1: username, 2: role name.
+#: includes/class-onboarding.php:213
+#, php-format
+msgid "Your AI acts as <strong>%1$s</strong> (%2$s)."
+msgstr ""
+
+#: includes/class-onboarding.php:231
+msgid "Create a new password"
+msgstr ""
+
+#: includes/class-onboarding.php:267
+msgid "Your AI app logs in with an <strong>Application Password</strong>: a separate password that only works for API access and can be revoked at any time without touching anyone's normal login."
+msgstr ""
+
+#: includes/class-onboarding.php:271
+msgid "<strong>Create a dedicated user</strong> (recommended). Everything the AI does shows up under this name, and its role sets the limits."
+msgstr ""
+
+#: includes/class-onboarding.php:277
+msgid "Editor: manages all posts, pages, media and comments"
+msgstr ""
+
+#: includes/class-onboarding.php:278
+msgid "Author: only their own posts"
+msgstr ""
+
+#: includes/class-onboarding.php:280
+msgid "Administrator: needed for site settings and plugins"
+msgstr ""
+
+#. translators: %s: the current user's username.
+#: includes/class-onboarding.php:292
+#, php-format
+msgid "<strong>Use my own account</strong> (%s). Simpler, but the AI gets all of your permissions."
+msgstr ""
+
+#: includes/class-onboarding.php:301
+msgid "Site settings and plugin abilities only work for administrators. Editor is the safe choice for content work."
+msgstr ""
+
+#: includes/class-onboarding.php:302
+msgid "Create login"
+msgstr ""
+
+#: includes/class-registry.php:38
+msgid "Posts & pages"
+msgstr ""
+
+#: includes/class-registry.php:39
+msgid "Posts, pages and custom post types: find, read, create, update, trash, restore, delete and revisions."
+msgstr ""
+
+#: includes/class-registry.php:42
+msgid "Media library"
+msgstr ""
+
+#: includes/class-registry.php:43
+msgid "Find, upload, edit and delete media files."
+msgstr ""
+
+#: includes/class-registry.php:46
+msgid "Categories, tags & taxonomies"
+msgstr ""
+
+#: includes/class-registry.php:47
+msgid "Find, create, update and delete terms."
+msgstr ""
+
+#: includes/class-registry.php:50
+msgid "Comments"
+msgstr ""
+
+#: includes/class-registry.php:51
+msgid "Find, moderate, reply to and delete comments."
+msgstr ""
+
+#: includes/class-registry.php:54
+msgid "Menus"
+msgstr ""
+
+#: includes/class-registry.php:55
+msgid "Classic navigation menus. Block themes store navigation as wp_navigation posts (see Posts & pages)."
+msgstr ""
+
+#: includes/class-registry.php:58
+msgid "Users"
+msgstr ""
+
+#: includes/class-registry.php:59
+msgid "Look up user accounts."
+msgstr ""
+
+#: includes/class-registry.php:62
+msgid "Site settings"
+msgstr ""
+
+#: includes/class-registry.php:63
+msgid "Read and change general site settings."
+msgstr ""
+
+#: includes/class-registry.php:66
+msgid "Plugins & themes"
+msgstr ""
+
+#: includes/class-registry.php:67
+msgid "List plugins and themes, activate and deactivate plugins."
+msgstr ""
+
+#: includes/class-registry.php:70
+msgid "Block editor reference"
+msgstr ""
+
+#: includes/class-registry.php:71
+msgid "Look up registered blocks and patterns so content can be written as valid block markup."
+msgstr ""
+
+#: includes/class-schema.php:114
+msgid "Results per page (1-100)."
+msgstr ""
+
+#: includes/class-schema.php:128
+msgid "Page number, starting at 1."
+msgstr ""
+
+#. translators: %s: Git tag name.
+#: includes/class-updater.php:110
+#: includes/class-updater.php:169
+#, php-format
+msgid "The latest release tag \"%s\" is not a version number."
+msgstr ""
+
+#: includes/class-updater.php:152
+msgid "No published release found on GitHub yet."
+msgstr ""
+
+#: includes/class-updater.php:155
+msgid "GitHub's rate limit for this server was reached. MCP Connect will try again later."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-updater.php:158
+#, php-format
+msgid "GitHub answered with HTTP %d."
+msgstr ""
+
+#: includes/class-updater.php:163
+msgid "GitHub returned an unexpected response."
+msgstr ""
+
+#. translators: %s: file name.
+#: includes/class-updater.php:181
+#, php-format
+msgid "The latest release has no %s attached yet."
+msgstr ""
+
+#: includes/class-updater.php:488
+msgid "The update package does not contain MCP Connect."
+msgstr ""
+
+#: includes/class-updater.php:493
+msgid "Could not prepare the MCP Connect update folder."
+msgstr ""
+
+#: includes/class-updater.php:529
+msgid "Check for updates"
+msgstr ""
+
+#: includes/class-updater.php:530
+#: includes/class-updater.php:670
+msgid "Releases on GitHub"
+msgstr ""
+
+#: includes/class-updater.php:571
+msgid "<strong>MCP Connect:</strong> could not check for updates."
+msgstr ""
+
+#. translators: 1: new version number, 2: installed version number.
+#: includes/class-updater.php:580
+#, php-format
+msgid "<strong>MCP Connect %1$s is available</strong> (you have %2$s)."
+msgstr ""
+
+#: includes/class-updater.php:587
+#: includes/class-updater.php:652
+msgid "Go to Updates"
+msgstr ""
+
+#. translators: %s: version number.
+#: includes/class-updater.php:595
+#, php-format
+msgid "<strong>MCP Connect</strong> is up to date (version %s)."
+msgstr ""
+
+#: includes/class-updater.php:640
+msgid "Updates"
+msgstr ""
+
+#: includes/class-updater.php:643
+msgid "Installed version"
+msgstr ""
+
+#: includes/class-updater.php:647
+msgid "Latest release"
+msgstr ""
+
+#: includes/class-updater.php:652
+msgid "Update available."
+msgstr ""
+
+#: includes/class-updater.php:654
+msgid "You're up to date."
+msgstr ""
+
+#: includes/class-updater.php:659
+msgid "Not checked yet."
+msgstr ""
+
+#. translators: %s: time span, e.g. "5 mins".
+#: includes/class-updater.php:665
+#, php-format
+msgid "(checked %s ago)"
+msgstr ""
+
+#: includes/class-updater.php:669
+msgid "Check for updates now"
+msgstr ""
+
+#. translators: %s: link to the GitHub repository.
+#: includes/class-updater.php:676
+#, php-format
+msgid "Updates come from %s. WordPress checks twice a day and shows new versions under Dashboard → Updates like any other plugin."
+msgstr ""
+
+#: includes/class-updater.php:687
+msgid "Automatic updates"
+msgstr ""
+
+#: includes/class-updater.php:693
+msgid "On."
+msgstr ""
+
+#: includes/class-updater.php:693
+msgid "New releases install automatically in the background."
+msgstr ""
+
+#: includes/class-updater.php:694
+msgid "Turn off"
+msgstr ""
+
+#: includes/class-updater.php:696
+msgid "Off. You install new releases yourself from Dashboard → Updates."
+msgstr ""
+
+#: includes/class-updater.php:697
+msgid "Turn on"
+msgstr ""
+
+#: mcp-connect.php:69
+msgid "<strong>MCP Connect</strong> needs WordPress 6.9 or later (it relies on the Abilities API)."
+msgstr ""
