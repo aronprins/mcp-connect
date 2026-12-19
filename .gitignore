@@ -5,3 +5,6 @@ vendor/
 .claude/
 .phpcs-cache
 composer.lock
+
+# Git worktrees for parallel work (AGENTS.md, "One site, one folder").
+/.worktrees/
