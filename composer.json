@@ -24,7 +24,7 @@
 		}
 	},
 	"scripts": {
-		"lint": "find . -name '*.php' -not -path './vendor/*' -not -path './build/*' -print0 | xargs -0 -n1 php -l > /dev/null",
+		"lint": "find . -name '*.php' -not -path './.worktrees/*' -not -path './vendor/*' -not -path './build/*' -print0 | xargs -0 -n1 php -l > /dev/null",
 		"phpcs": "phpcs",
 		"phpcbf": "phpcbf"
 	}
